@@ -1,0 +1,212 @@
+[
+  {
+    "id": "24fa1e5d-780a-4006-a5ea-9be21bf3bbc7",
+    "name": "NYARUGENGE",
+    "province": {
+      "id": "15db7f50-435a-4100-b0bc-ac38c89ae65f"
+    }
+  },
+  {
+    "id": "88676e75-afac-4e28-bbbc-128052c794c8",
+    "name": "GASABO",
+    "province": {
+      "id": "15db7f50-435a-4100-b0bc-ac38c89ae65f"
+    }
+  },
+  {
+    "id": "fd016573-1feb-4483-9987-c3dd866f608b",
+    "name": "KICUKIRO",
+    "province": {
+      "id": "15db7f50-435a-4100-b0bc-ac38c89ae65f"
+    }
+  },
+  {
+    "id": "52b6f18e-c518-4223-986e-53a02104f5b3",
+    "name": "NYANZA",
+    "province": {
+      "id": "69605e85-b93b-4ff7-8005-574f2047cffa"
+    }
+  },
+  {
+    "id": "cbb18fbb-1648-4180-b570-54619e33cd8c",
+    "name": "GISAGARA",
+    "province": {
+      "id": "69605e85-b93b-4ff7-8005-574f2047cffa"
+    }
+  },
+  {
+    "id": "0c45cea0-3ac8-4bf2-92db-5b60fdd58c4b",
+    "name": "NYARUGURU",
+    "province": {
+      "id": "69605e85-b93b-4ff7-8005-574f2047cffa"
+    }
+  },
+  {
+    "id": "fbb47339-d627-4f2f-8a06-cb14aae29c66",
+    "name": "HUYE",
+    "province": {
+      "id": "69605e85-b93b-4ff7-8005-574f2047cffa"
+    }
+  },
+  {
+    "id": "5fd1d159-d91c-4fa4-9bd9-845635001a3a",
+    "name": "NYAMAGABE",
+    "province": {
+      "id": "69605e85-b93b-4ff7-8005-574f2047cffa"
+    }
+  },
+  {
+    "id": "1e9a70e0-5e72-4293-8069-f8ccd6d278c3",
+    "name": "RUHANGO",
+    "province": {
+      "id": "69605e85-b93b-4ff7-8005-574f2047cffa"
+    }
+  },
+  {
+    "id": "693af282-a890-4808-8888-b3a9853612c8",
+    "name": "MUHANGA",
+    "province": {
+      "id": "69605e85-b93b-4ff7-8005-574f2047cffa"
+    }
+  },
+  {
+    "id": "d19d4306-5c14-45fb-9980-7f7313c166a1",
+    "name": "KAMONYI",
+    "province": {
+      "id": "69605e85-b93b-4ff7-8005-574f2047cffa"
+    }
+  },
+  {
+    "id": "51768986-1785-448b-880d-5697ce1353dd",
+    "name": "KARONGI",
+    "province": {
+      "id": "ad3a8fb2-799c-4d91-8504-3c8500be8d51"
+    }
+  },
+  {
+    "id": "b4262fc2-bc02-4251-9ddc-589466762a88",
+    "name": "RUTSIRO",
+    "province": {
+      "id": "ad3a8fb2-799c-4d91-8504-3c8500be8d51"
+    }
+  },
+  {
+    "id": "48d3d8d4-2c9e-4e69-9e9a-e52b1ba849ce",
+    "name": "RUBAVU",
+    "province": {
+      "id": "ad3a8fb2-799c-4d91-8504-3c8500be8d51"
+    }
+  },
+  {
+    "id": "68d36c14-9120-4776-b073-ffaeed08f7a3",
+    "name": "NYABIHU",
+    "province": {
+      "id": "ad3a8fb2-799c-4d91-8504-3c8500be8d51"
+    }
+  },
+  {
+    "id": "cfcffcf9-a635-4634-9a45-cfe68a0fc155",
+    "name": "NGORORERO",
+    "province": {
+      "id": "ad3a8fb2-799c-4d91-8504-3c8500be8d51"
+    }
+  },
+  {
+    "id": "24eb9da5-2b86-498f-9c53-1bbdf6379f53",
+    "name": "RUSIZI",
+    "province": {
+      "id": "ad3a8fb2-799c-4d91-8504-3c8500be8d51"
+    }
+  },
+  {
+    "id": "4612fc50-d9db-4fae-ac4c-a3e1dc575076",
+    "name": "NYAMASHEKE",
+    "province": {
+      "id": "ad3a8fb2-799c-4d91-8504-3c8500be8d51"
+    }
+  },
+  {
+    "id": "d250127f-6f9d-47f5-97bb-241738e53820",
+    "name": "RULINDO",
+    "province": {
+      "id": "b5f66a3d-e1ed-429b-89b5-d4b728c6f890"
+    }
+  },
+  {
+    "id": "08c62297-cc5f-457a-9212-f67d97f270b1",
+    "name": "GAKENKE",
+    "province": {
+      "id": "b5f66a3d-e1ed-429b-89b5-d4b728c6f890"
+    }
+  },
+  {
+    "id": "c96960a4-faa9-4a81-8776-ff28c948f4e1",
+    "name": "MUSANZE",
+    "province": {
+      "id": "b5f66a3d-e1ed-429b-89b5-d4b728c6f890"
+    }
+  },
+  {
+    "id": "268c8edf-056a-4c54-84f2-7cb0df6162fb",
+    "name": "BURERA",
+    "province": {
+      "id": "b5f66a3d-e1ed-429b-89b5-d4b728c6f890"
+    }
+  },
+  {
+    "id": "cb42f768-ba45-4016-a9c8-f11bd77e60db",
+    "name": "GICUMBI",
+    "province": {
+      "id": "b5f66a3d-e1ed-429b-89b5-d4b728c6f890"
+    }
+  },
+  {
+    "id": "c22d1384-54e3-4baf-9d94-ed6575b69ac9",
+    "name": "RWAMAGANA",
+    "province": {
+      "id": "ec4cb1b5-7f98-4a11-a115-94e025b0ad3d"
+    }
+  },
+  {
+    "id": "3a0c342b-6362-4e5d-8cbb-ab62f7c7358d",
+    "name": "NYAGATARE",
+    "province": {
+      "id": "ec4cb1b5-7f98-4a11-a115-94e025b0ad3d"
+    }
+  },
+  {
+    "id": "8684af46-5eab-4752-bebf-2722b45c42a9",
+    "name": "GATSIBO",
+    "province": {
+      "id": "ec4cb1b5-7f98-4a11-a115-94e025b0ad3d"
+    }
+  },
+  {
+    "id": "6fe9f701-6cc9-427c-8e26-7533b07bb959",
+    "name": "KAYONZA",
+    "province": {
+      "id": "ec4cb1b5-7f98-4a11-a115-94e025b0ad3d"
+    }
+  },
+  {
+    "id": "618548a5-e329-4f53-9b01-e78a67471ecb",
+    "name": "KIREHE",
+    "province": {
+      "id": "ec4cb1b5-7f98-4a11-a115-94e025b0ad3d"
+    }
+  },
+  {
+    "id": "09bdbf99-cd7d-48bf-a03e-3050c4a7ee09",
+    "name": "NGOMA",
+    "province": {
+      "id": "ec4cb1b5-7f98-4a11-a115-94e025b0ad3d"
+    }
+  },
+  {
+    "id": "2940001e-bde5-461e-a072-51e4f2c70165",
+    "name": "BUGESERA",
+    "province": {
+      "id": "ec4cb1b5-7f98-4a11-a115-94e025b0ad3d"
+    }
+  }
+]

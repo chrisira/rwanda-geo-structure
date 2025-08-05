@@ -1,0 +1,32 @@
+[
+  {
+    "id": "15db7f50-435a-4100-b0bc-ac38c89ae65f",
+    "nameRw": "Umujyi wa Kigali",
+    "nameEn": "Kigali City",
+    "nameFr": "Ville de Kigali"
+  },
+  {
+    "id": "69605e85-b93b-4ff7-8005-574f2047cffa",
+    "nameRw": "Amajyepfo",
+    "nameEn": "South",
+    "nameFr": "Sud"
+  },
+  {
+    "id": "ad3a8fb2-799c-4d91-8504-3c8500be8d51",
+    "nameRw": "Iburengerazuba",
+    "nameEn": "West",
+    "nameFr": "Ouest"
+  },
+  {
+    "id": "b5f66a3d-e1ed-429b-89b5-d4b728c6f890",
+    "nameRw": "Amajyaruguru",
+    "nameEn": "North",
+    "nameFr": "Nord"
+  },
+  {
+    "id": "ec4cb1b5-7f98-4a11-a115-94e025b0ad3d",
+    "nameRw": "Iburasirazuba",
+    "nameEn": "East",
+    "nameFr": "Est"
+  }
+]

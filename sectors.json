@@ -1,0 +1,2914 @@
+[
+  {
+    "id": "b0fd41c5-1920-498e-a374-2b2066fe3be1",
+    "name": "Gitega",
+    "district": {
+      "id": "24fa1e5d-780a-4006-a5ea-9be21bf3bbc7"
+    }
+  },
+  {
+    "id": "f57fc9da-ee13-4aeb-93c2-a26dea3e7f39",
+    "name": "Kanyinya",
+    "district": {
+      "id": "24fa1e5d-780a-4006-a5ea-9be21bf3bbc7"
+    }
+  },
+  {
+    "id": "06d0fffa-8b4b-4493-96e7-d19f9c0d93e8",
+    "name": "Kigali",
+    "district": {
+      "id": "24fa1e5d-780a-4006-a5ea-9be21bf3bbc7"
+    }
+  },
+  {
+    "id": "8e690616-614d-4ee4-9b7d-2561f73dcc41",
+    "name": "Kimisagara",
+    "district": {
+      "id": "24fa1e5d-780a-4006-a5ea-9be21bf3bbc7"
+    }
+  },
+  {
+    "id": "acde5500-4057-4acd-ae3e-b9a82ff72868",
+    "name": "Mageragere",
+    "district": {
+      "id": "24fa1e5d-780a-4006-a5ea-9be21bf3bbc7"
+    }
+  },
+  {
+    "id": "b682f081-7e30-4a5a-8f67-adebbae70d93",
+    "name": "Muhima",
+    "district": {
+      "id": "24fa1e5d-780a-4006-a5ea-9be21bf3bbc7"
+    }
+  },
+  {
+    "id": "6ded7960-3b6c-4e60-8f71-24e84112cd0a",
+    "name": "Nyakabanda",
+    "district": {
+      "id": "24fa1e5d-780a-4006-a5ea-9be21bf3bbc7"
+    }
+  },
+  {
+    "id": "df2b3838-a827-41d9-a74d-c57358d2971d",
+    "name": "Nyamirambo",
+    "district": {
+      "id": "24fa1e5d-780a-4006-a5ea-9be21bf3bbc7"
+    }
+  },
+  {
+    "id": "077ab723-ab75-4801-b839-8424cb9b2cf0",
+    "name": "Nyarugenge",
+    "district": {
+      "id": "24fa1e5d-780a-4006-a5ea-9be21bf3bbc7"
+    }
+  },
+  {
+    "id": "b25b2bf0-2dbe-4b4f-8080-e9a36fbb3984",
+    "name": "Rwezamenyo",
+    "district": {
+      "id": "24fa1e5d-780a-4006-a5ea-9be21bf3bbc7"
+    }
+  },
+  {
+    "id": "d02994d1-ffa0-4ce3-a390-dbc7d2cf1aab",
+    "name": "Bumbogo",
+    "district": {
+      "id": "88676e75-afac-4e28-bbbc-128052c794c8"
+    }
+  },
+  {
+    "id": "47e58283-0b61-4366-8eca-965b155202f7",
+    "name": "Gatsata",
+    "district": {
+      "id": "88676e75-afac-4e28-bbbc-128052c794c8"
+    }
+  },
+  {
+    "id": "edd7f04e-68bc-459b-be8f-989ef10fd42b",
+    "name": "Gikomero",
+    "district": {
+      "id": "88676e75-afac-4e28-bbbc-128052c794c8"
+    }
+  },
+  {
+    "id": "36f4f30d-47b4-4b42-b328-ca80a796edfb",
+    "name": "Gisozi",
+    "district": {
+      "id": "88676e75-afac-4e28-bbbc-128052c794c8"
+    }
+  },
+  {
+    "id": "fac04663-c7ac-4063-9133-fc9fefd6f69e",
+    "name": "Jabana",
+    "district": {
+      "id": "88676e75-afac-4e28-bbbc-128052c794c8"
+    }
+  },
+  {
+    "id": "6a444751-b22f-4df0-8d4e-bfb003b467db",
+    "name": "Jali",
+    "district": {
+      "id": "88676e75-afac-4e28-bbbc-128052c794c8"
+    }
+  },
+  {
+    "id": "807f1336-68d6-406b-be8d-9acebef0ea1e",
+    "name": "Kacyiru",
+    "district": {
+      "id": "88676e75-afac-4e28-bbbc-128052c794c8"
+    }
+  },
+  {
+    "id": "07911efb-544e-4d6f-ae7d-7407a95afcc3",
+    "name": "Kimihurura",
+    "district": {
+      "id": "88676e75-afac-4e28-bbbc-128052c794c8"
+    }
+  },
+  {
+    "id": "175c1b85-9748-4253-a6ed-fbe435ad6bf3",
+    "name": "Kimironko",
+    "district": {
+      "id": "88676e75-afac-4e28-bbbc-128052c794c8"
+    }
+  },
+  {
+    "id": "d37158cf-f99f-4589-8f22-e9719701b143",
+    "name": "Kinyinya",
+    "district": {
+      "id": "88676e75-afac-4e28-bbbc-128052c794c8"
+    }
+  },
+  {
+    "id": "ba412432-bd8e-4729-b374-68f4a21b14a9",
+    "name": "Ndera",
+    "district": {
+      "id": "88676e75-afac-4e28-bbbc-128052c794c8"
+    }
+  },
+  {
+    "id": "8312cc95-04d3-4b93-b0ad-33a176d67394",
+    "name": "Nduba",
+    "district": {
+      "id": "88676e75-afac-4e28-bbbc-128052c794c8"
+    }
+  },
+  {
+    "id": "01e8caf6-4d8a-4f46-8ceb-3b07e0fb9285",
+    "name": "Remera",
+    "district": {
+      "id": "88676e75-afac-4e28-bbbc-128052c794c8"
+    }
+  },
+  {
+    "id": "49160863-b0c9-4947-9602-37fe1acc2336",
+    "name": "Rusororo",
+    "district": {
+      "id": "88676e75-afac-4e28-bbbc-128052c794c8"
+    }
+  },
+  {
+    "id": "2e16cf86-4e92-417a-889f-84a4327425ee",
+    "name": "Rutunga",
+    "district": {
+      "id": "88676e75-afac-4e28-bbbc-128052c794c8"
+    }
+  },
+  {
+    "id": "5db7fb94-7ad3-46ec-ab7d-3d717fc6bc37",
+    "name": "Gahanga",
+    "district": {
+      "id": "fd016573-1feb-4483-9987-c3dd866f608b"
+    }
+  },
+  {
+    "id": "8a21ed62-61e3-4959-8906-5302f722c699",
+    "name": "Gatenga",
+    "district": {
+      "id": "fd016573-1feb-4483-9987-c3dd866f608b"
+    }
+  },
+  {
+    "id": "6024ac2c-95c8-4424-85f6-07dfa1cc0a4b",
+    "name": "Gikondo",
+    "district": {
+      "id": "fd016573-1feb-4483-9987-c3dd866f608b"
+    }
+  },
+  {
+    "id": "548cbf03-23dc-4ef5-a859-e868b4b30413",
+    "name": "Kagarama",
+    "district": {
+      "id": "fd016573-1feb-4483-9987-c3dd866f608b"
+    }
+  },
+  {
+    "id": "4e2efa47-dc6d-44c8-83cd-2a02d66cc2dc",
+    "name": "Kanombe",
+    "district": {
+      "id": "fd016573-1feb-4483-9987-c3dd866f608b"
+    }
+  },
+  {
+    "id": "f06dc836-be6f-4644-805b-e4422339e890",
+    "name": "Kicukiro",
+    "district": {
+      "id": "fd016573-1feb-4483-9987-c3dd866f608b"
+    }
+  },
+  {
+    "id": "02d77be6-8d37-4c0f-afe2-a2285c1d8cc7",
+    "name": "Kigarama",
+    "district": {
+      "id": "fd016573-1feb-4483-9987-c3dd866f608b"
+    }
+  },
+  {
+    "id": "5597d342-e232-46d2-8478-e262c78ad462",
+    "name": "Masaka",
+    "district": {
+      "id": "fd016573-1feb-4483-9987-c3dd866f608b"
+    }
+  },
+  {
+    "id": "ab405148-bc33-4da5-91d0-ff0d520c31f9",
+    "name": "Niboye",
+    "district": {
+      "id": "fd016573-1feb-4483-9987-c3dd866f608b"
+    }
+  },
+  {
+    "id": "2c2fd48c-102f-4297-9564-c312ed5eef05",
+    "name": "Nyarugunga",
+    "district": {
+      "id": "fd016573-1feb-4483-9987-c3dd866f608b"
+    }
+  },
+  {
+    "id": "3842ad8d-e3c8-4f8e-82da-18a27139345f",
+    "name": "Busasamana",
+    "district": {
+      "id": "52b6f18e-c518-4223-986e-53a02104f5b3"
+    }
+  },
+  {
+    "id": "95b3d0df-574e-4818-a383-b328516b75a8",
+    "name": "Busoro",
+    "district": {
+      "id": "52b6f18e-c518-4223-986e-53a02104f5b3"
+    }
+  },
+  {
+    "id": "9ae96096-a6b0-4467-b53d-e6633a65ed60",
+    "name": "Cyabakamyi",
+    "district": {
+      "id": "52b6f18e-c518-4223-986e-53a02104f5b3"
+    }
+  },
+  {
+    "id": "0917933d-8813-4aee-adcc-e68d7e63bfab",
+    "name": "Kibilizi",
+    "district": {
+      "id": "52b6f18e-c518-4223-986e-53a02104f5b3"
+    }
+  },
+  {
+    "id": "6ac15624-f1f3-4f48-8063-23002e3961a0",
+    "name": "Kigoma",
+    "district": {
+      "id": "52b6f18e-c518-4223-986e-53a02104f5b3"
+    }
+  },
+  {
+    "id": "29e1a893-96a3-4077-af2f-19190cd236d6",
+    "name": "Mukingo",
+    "district": {
+      "id": "52b6f18e-c518-4223-986e-53a02104f5b3"
+    }
+  },
+  {
+    "id": "4d007bc1-0791-477b-9c32-ff58c6421809",
+    "name": "Muyira",
+    "district": {
+      "id": "52b6f18e-c518-4223-986e-53a02104f5b3"
+    }
+  },
+  {
+    "id": "0a297ed6-b29b-4684-852f-afd454966514",
+    "name": "Ntyazo",
+    "district": {
+      "id": "52b6f18e-c518-4223-986e-53a02104f5b3"
+    }
+  },
+  {
+    "id": "58470ee5-e018-46fe-b82c-3ea51f143173",
+    "name": "Nyagisozi",
+    "district": {
+      "id": "52b6f18e-c518-4223-986e-53a02104f5b3"
+    }
+  },
+  {
+    "id": "4976264b-24b2-4c03-8a30-4f7a33967d89",
+    "name": "Rwabicuma",
+    "district": {
+      "id": "52b6f18e-c518-4223-986e-53a02104f5b3"
+    }
+  },
+  {
+    "id": "4cea3f13-ba17-4b86-b88c-7e0e66a706a2",
+    "name": "Gikonko",
+    "district": {
+      "id": "cbb18fbb-1648-4180-b570-54619e33cd8c"
+    }
+  },
+  {
+    "id": "2af0ad7c-80fc-4b19-89a6-65a105914749",
+    "name": "Gishubi",
+    "district": {
+      "id": "cbb18fbb-1648-4180-b570-54619e33cd8c"
+    }
+  },
+  {
+    "id": "ecb00ac4-474d-4d37-9e16-084253d05c37",
+    "name": "Kansi",
+    "district": {
+      "id": "cbb18fbb-1648-4180-b570-54619e33cd8c"
+    }
+  },
+  {
+    "id": "9f5a2a45-87bb-4bc0-ad79-c912ccad1314",
+    "name": "Kibirizi",
+    "district": {
+      "id": "cbb18fbb-1648-4180-b570-54619e33cd8c"
+    }
+  },
+  {
+    "id": "500963e1-538a-4880-adf3-efa2f0460b73",
+    "name": "Kigembe",
+    "district": {
+      "id": "cbb18fbb-1648-4180-b570-54619e33cd8c"
+    }
+  },
+  {
+    "id": "d8a1111f-36d6-4f3d-ae59-499b777615c7",
+    "name": "Mamba",
+    "district": {
+      "id": "cbb18fbb-1648-4180-b570-54619e33cd8c"
+    }
+  },
+  {
+    "id": "f1d33b6d-5014-472a-b40b-2f424d1a94ee",
+    "name": "Muganza",
+    "district": {
+      "id": "cbb18fbb-1648-4180-b570-54619e33cd8c"
+    }
+  },
+  {
+    "id": "a9e5d6ca-7b6b-4c25-8864-68d784523bc4",
+    "name": "Mugombwa",
+    "district": {
+      "id": "cbb18fbb-1648-4180-b570-54619e33cd8c"
+    }
+  },
+  {
+    "id": "2ee92f85-489f-49c5-ac26-97615d00eb06",
+    "name": "Mukindo",
+    "district": {
+      "id": "cbb18fbb-1648-4180-b570-54619e33cd8c"
+    }
+  },
+  {
+    "id": "77b59da6-eae2-4b43-ba21-05efed41e8c0",
+    "name": "Musha",
+    "district": {
+      "id": "cbb18fbb-1648-4180-b570-54619e33cd8c"
+    }
+  },
+  {
+    "id": "9761b033-20fb-450c-876a-e773d2550e3f",
+    "name": "Ndora",
+    "district": {
+      "id": "cbb18fbb-1648-4180-b570-54619e33cd8c"
+    }
+  },
+  {
+    "id": "01f4df0c-9395-41e1-a96c-8cb173bf802e",
+    "name": "Nyanza",
+    "district": {
+      "id": "cbb18fbb-1648-4180-b570-54619e33cd8c"
+    }
+  },
+  {
+    "id": "5db1c2fa-8e65-46c5-bc9e-52ae8a54681e",
+    "name": "Save",
+    "district": {
+      "id": "cbb18fbb-1648-4180-b570-54619e33cd8c"
+    }
+  },
+  {
+    "id": "142cbcf1-e7b0-4440-a953-601c2af4a0c3",
+    "name": "Busanze",
+    "district": {
+      "id": "0c45cea0-3ac8-4bf2-92db-5b60fdd58c4b"
+    }
+  },
+  {
+    "id": "35dfc263-e4b1-45a0-9638-a6648db47574",
+    "name": "Cyahinda",
+    "district": {
+      "id": "0c45cea0-3ac8-4bf2-92db-5b60fdd58c4b"
+    }
+  },
+  {
+    "id": "763ccdfc-5d1b-4437-96f4-fe8b52d1e734",
+    "name": "Kibeho",
+    "district": {
+      "id": "0c45cea0-3ac8-4bf2-92db-5b60fdd58c4b"
+    }
+  },
+  {
+    "id": "a3fea862-3652-4ac3-81ed-de921e7e5b3d",
+    "name": "Kivu",
+    "district": {
+      "id": "0c45cea0-3ac8-4bf2-92db-5b60fdd58c4b"
+    }
+  },
+  {
+    "id": "60994dc6-c22e-4d3d-8d39-a876800c0345",
+    "name": "Mata",
+    "district": {
+      "id": "0c45cea0-3ac8-4bf2-92db-5b60fdd58c4b"
+    }
+  },
+  {
+    "id": "b37eed72-df0f-4816-b9c5-94d477063922",
+    "name": "Muganza",
+    "district": {
+      "id": "0c45cea0-3ac8-4bf2-92db-5b60fdd58c4b"
+    }
+  },
+  {
+    "id": "76589f9c-7ff9-4332-82dd-de97ecede275",
+    "name": "Munini",
+    "district": {
+      "id": "0c45cea0-3ac8-4bf2-92db-5b60fdd58c4b"
+    }
+  },
+  {
+    "id": "f44dd1d0-8c5f-418a-b61c-827e32f3cbc9",
+    "name": "Ngera",
+    "district": {
+      "id": "0c45cea0-3ac8-4bf2-92db-5b60fdd58c4b"
+    }
+  },
+  {
+    "id": "c7c601ec-de59-4e4f-998e-055c24aa900d",
+    "name": "Ngoma",
+    "district": {
+      "id": "0c45cea0-3ac8-4bf2-92db-5b60fdd58c4b"
+    }
+  },
+  {
+    "id": "12139bb3-3b0a-40cc-9747-12558b1a1298",
+    "name": "Nyabimata",
+    "district": {
+      "id": "0c45cea0-3ac8-4bf2-92db-5b60fdd58c4b"
+    }
+  },
+  {
+    "id": "8bc94342-7152-4fdb-8773-d92a64fa796a",
+    "name": "Nyagisozi",
+    "district": {
+      "id": "0c45cea0-3ac8-4bf2-92db-5b60fdd58c4b"
+    }
+  },
+  {
+    "id": "b824742e-4a3f-46c1-ae57-7e582e33bb3a",
+    "name": "Ruheru",
+    "district": {
+      "id": "0c45cea0-3ac8-4bf2-92db-5b60fdd58c4b"
+    }
+  },
+  {
+    "id": "27cb33fe-e034-4616-a5df-b948462d4346",
+    "name": "Ruramba",
+    "district": {
+      "id": "0c45cea0-3ac8-4bf2-92db-5b60fdd58c4b"
+    }
+  },
+  {
+    "id": "36beacfd-60dc-4760-a846-b8a4018846d4",
+    "name": "Rusenge",
+    "district": {
+      "id": "0c45cea0-3ac8-4bf2-92db-5b60fdd58c4b"
+    }
+  },
+  {
+    "id": "fdfab02e-d052-4d9e-8195-14a0e6363418",
+    "name": "Gishamvu",
+    "district": {
+      "id": "fbb47339-d627-4f2f-8a06-cb14aae29c66"
+    }
+  },
+  {
+    "id": "94c0be83-44a3-4d72-a644-aa968749b71e",
+    "name": "Huye",
+    "district": {
+      "id": "fbb47339-d627-4f2f-8a06-cb14aae29c66"
+    }
+  },
+  {
+    "id": "ffc86e40-9fa7-49ce-9f75-d72a7618244a",
+    "name": "Karama",
+    "district": {
+      "id": "fbb47339-d627-4f2f-8a06-cb14aae29c66"
+    }
+  },
+  {
+    "id": "09e9ed23-b606-4fd6-9e5f-1dca45235417",
+    "name": "Kigoma",
+    "district": {
+      "id": "fbb47339-d627-4f2f-8a06-cb14aae29c66"
+    }
+  },
+  {
+    "id": "651e1a0c-9b10-424d-a9c6-cfaa8068408a",
+    "name": "Kinazi",
+    "district": {
+      "id": "fbb47339-d627-4f2f-8a06-cb14aae29c66"
+    }
+  },
+  {
+    "id": "fd73b1ff-35ef-4012-92e0-0b064c3176ac",
+    "name": "Maraba",
+    "district": {
+      "id": "fbb47339-d627-4f2f-8a06-cb14aae29c66"
+    }
+  },
+  {
+    "id": "5019eff4-52cd-4bf6-8239-8d32bdc37295",
+    "name": "Mbazi",
+    "district": {
+      "id": "fbb47339-d627-4f2f-8a06-cb14aae29c66"
+    }
+  },
+  {
+    "id": "e9128202-486d-42cd-9b6d-fdd46698c368",
+    "name": "Mukura",
+    "district": {
+      "id": "fbb47339-d627-4f2f-8a06-cb14aae29c66"
+    }
+  },
+  {
+    "id": "66e31198-8e3c-4cb0-949e-5be0c10c60cd",
+    "name": "Ngoma",
+    "district": {
+      "id": "fbb47339-d627-4f2f-8a06-cb14aae29c66"
+    }
+  },
+  {
+    "id": "0d88b1db-a6ac-44cc-be33-5f05d5d18ae9",
+    "name": "Ruhashya",
+    "district": {
+      "id": "fbb47339-d627-4f2f-8a06-cb14aae29c66"
+    }
+  },
+  {
+    "id": "1fc685ef-57a0-42a5-9761-1d2499b14aa7",
+    "name": "Rusatira",
+    "district": {
+      "id": "fbb47339-d627-4f2f-8a06-cb14aae29c66"
+    }
+  },
+  {
+    "id": "dbe97d0a-7531-4ced-aeec-355a095ec758",
+    "name": "Rwaniro",
+    "district": {
+      "id": "fbb47339-d627-4f2f-8a06-cb14aae29c66"
+    }
+  },
+  {
+    "id": "ef158ab8-56f0-484c-b813-e2e28efa9621",
+    "name": "Simbi",
+    "district": {
+      "id": "fbb47339-d627-4f2f-8a06-cb14aae29c66"
+    }
+  },
+  {
+    "id": "c6026c11-cfe5-4296-b831-41714d6a5e8c",
+    "name": "Tumba",
+    "district": {
+      "id": "fbb47339-d627-4f2f-8a06-cb14aae29c66"
+    }
+  },
+  {
+    "id": "59424809-60ca-474d-b79e-cee6589d91dd",
+    "name": "Buruhukiro",
+    "district": {
+      "id": "5fd1d159-d91c-4fa4-9bd9-845635001a3a"
+    }
+  },
+  {
+    "id": "d9e28ae7-3245-4dcd-85ce-a8da2412a458",
+    "name": "Cyanika",
+    "district": {
+      "id": "5fd1d159-d91c-4fa4-9bd9-845635001a3a"
+    }
+  },
+  {
+    "id": "1c567bff-2ca2-46b9-9120-aa7e5b20c7d1",
+    "name": "Gasaka",
+    "district": {
+      "id": "5fd1d159-d91c-4fa4-9bd9-845635001a3a"
+    }
+  },
+  {
+    "id": "bdb2fee8-3d92-4f3a-9470-1cd02aa7cfd6",
+    "name": "Gatare",
+    "district": {
+      "id": "5fd1d159-d91c-4fa4-9bd9-845635001a3a"
+    }
+  },
+  {
+    "id": "c4be8d35-f74d-4478-a22a-3f1e122158d1",
+    "name": "Kaduha",
+    "district": {
+      "id": "5fd1d159-d91c-4fa4-9bd9-845635001a3a"
+    }
+  },
+  {
+    "id": "4fbb2499-dc67-4b4f-ae08-22e12db29b87",
+    "name": "Kamegeri",
+    "district": {
+      "id": "5fd1d159-d91c-4fa4-9bd9-845635001a3a"
+    }
+  },
+  {
+    "id": "de0f9373-a74f-4901-b335-8519bd9bd06b",
+    "name": "Kibirizi",
+    "district": {
+      "id": "5fd1d159-d91c-4fa4-9bd9-845635001a3a"
+    }
+  },
+  {
+    "id": "66486697-710b-414f-8e94-3b9b31b5192f",
+    "name": "Kibumbwe",
+    "district": {
+      "id": "5fd1d159-d91c-4fa4-9bd9-845635001a3a"
+    }
+  },
+  {
+    "id": "34ad592e-3f07-4b06-b906-89b49650ca0f",
+    "name": "Kitabi",
+    "district": {
+      "id": "5fd1d159-d91c-4fa4-9bd9-845635001a3a"
+    }
+  },
+  {
+    "id": "26a1c5f5-02c6-4201-80ca-001fac3bf044",
+    "name": "Mbazi",
+    "district": {
+      "id": "5fd1d159-d91c-4fa4-9bd9-845635001a3a"
+    }
+  },
+  {
+    "id": "b111d256-1cb6-47f6-b19d-e207ca74234c",
+    "name": "Mugano",
+    "district": {
+      "id": "5fd1d159-d91c-4fa4-9bd9-845635001a3a"
+    }
+  },
+  {
+    "id": "b8684e13-b437-4bb4-b73b-c047f349c628",
+    "name": "Musange",
+    "district": {
+      "id": "5fd1d159-d91c-4fa4-9bd9-845635001a3a"
+    }
+  },
+  {
+    "id": "cf7e39b4-1563-418e-b59e-1aa1b3a44248",
+    "name": "Musebeya",
+    "district": {
+      "id": "5fd1d159-d91c-4fa4-9bd9-845635001a3a"
+    }
+  },
+  {
+    "id": "3919869d-b94f-4d37-982c-d8eddba008ce",
+    "name": "Mushubi",
+    "district": {
+      "id": "5fd1d159-d91c-4fa4-9bd9-845635001a3a"
+    }
+  },
+  {
+    "id": "1376ca83-ed67-4245-818a-1f9f5f80674f",
+    "name": "Nkomane",
+    "district": {
+      "id": "5fd1d159-d91c-4fa4-9bd9-845635001a3a"
+    }
+  },
+  {
+    "id": "10ab04a7-73ec-4d98-92bc-21b7e7e7fa9d",
+    "name": "Tare",
+    "district": {
+      "id": "5fd1d159-d91c-4fa4-9bd9-845635001a3a"
+    }
+  },
+  {
+    "id": "06323f48-8870-45b5-b18d-1356fc7f1f34",
+    "name": "Uwinkingi",
+    "district": {
+      "id": "5fd1d159-d91c-4fa4-9bd9-845635001a3a"
+    }
+  },
+  {
+    "id": "69785cb0-b3e3-4891-9f70-baec776de253",
+    "name": "Bweramana",
+    "district": {
+      "id": "1e9a70e0-5e72-4293-8069-f8ccd6d278c3"
+    }
+  },
+  {
+    "id": "9c23781b-eb01-4355-aeef-8d75d8c9c6c9",
+    "name": "Byimana",
+    "district": {
+      "id": "1e9a70e0-5e72-4293-8069-f8ccd6d278c3"
+    }
+  },
+  {
+    "id": "2e380381-8985-4185-bc96-871a1bbe5693",
+    "name": "Kabagali",
+    "district": {
+      "id": "1e9a70e0-5e72-4293-8069-f8ccd6d278c3"
+    }
+  },
+  {
+    "id": "a588bb28-5082-40cb-8922-66d879bf52d7",
+    "name": "Kinazi",
+    "district": {
+      "id": "1e9a70e0-5e72-4293-8069-f8ccd6d278c3"
+    }
+  },
+  {
+    "id": "061ac455-3130-4f1b-928e-5b5884103bc0",
+    "name": "Kinihira",
+    "district": {
+      "id": "1e9a70e0-5e72-4293-8069-f8ccd6d278c3"
+    }
+  },
+  {
+    "id": "8d1515b3-5bdb-4ccd-917b-cbe4e35d828a",
+    "name": "Mbuye",
+    "district": {
+      "id": "1e9a70e0-5e72-4293-8069-f8ccd6d278c3"
+    }
+  },
+  {
+    "id": "a5c0a56f-6bd4-493b-a542-77a301eff339",
+    "name": "Mwendo",
+    "district": {
+      "id": "1e9a70e0-5e72-4293-8069-f8ccd6d278c3"
+    }
+  },
+  {
+    "id": "ae8d1754-7715-4937-8b03-65f95956f158",
+    "name": "Ntongwe",
+    "district": {
+      "id": "1e9a70e0-5e72-4293-8069-f8ccd6d278c3"
+    }
+  },
+  {
+    "id": "943239cc-b58d-4ec8-9708-e98eb3b45d1c",
+    "name": "Ruhango",
+    "district": {
+      "id": "1e9a70e0-5e72-4293-8069-f8ccd6d278c3"
+    }
+  },
+  {
+    "id": "a4fce154-c0c7-437f-84f2-a131eb2a0171",
+    "name": "Cyeza",
+    "district": {
+      "id": "693af282-a890-4808-8888-b3a9853612c8"
+    }
+  },
+  {
+    "id": "9c2d18e9-4999-4dc5-9abd-b992cba01f7d",
+    "name": "Kabacuzi",
+    "district": {
+      "id": "693af282-a890-4808-8888-b3a9853612c8"
+    }
+  },
+  {
+    "id": "df6729f4-cad3-4f08-b838-2c238b9db3fa",
+    "name": "Kibangu",
+    "district": {
+      "id": "693af282-a890-4808-8888-b3a9853612c8"
+    }
+  },
+  {
+    "id": "4bd5fdf5-9ef0-4c3f-a119-f3d9ea46f923",
+    "name": "Kiyumba",
+    "district": {
+      "id": "693af282-a890-4808-8888-b3a9853612c8"
+    }
+  },
+  {
+    "id": "1b9369da-b25a-42e3-9a6f-8534fcab437b",
+    "name": "Muhanga",
+    "district": {
+      "id": "693af282-a890-4808-8888-b3a9853612c8"
+    }
+  },
+  {
+    "id": "838b0688-6d79-4181-a5b2-3e14adf95320",
+    "name": "Mushishiro",
+    "district": {
+      "id": "693af282-a890-4808-8888-b3a9853612c8"
+    }
+  },
+  {
+    "id": "fa92f43b-0611-4cf0-8a3e-315f7e443429",
+    "name": "Nyabinoni",
+    "district": {
+      "id": "693af282-a890-4808-8888-b3a9853612c8"
+    }
+  },
+  {
+    "id": "5e726a26-8b4f-44b5-ad8d-02705962507f",
+    "name": "Nyamabuye",
+    "district": {
+      "id": "693af282-a890-4808-8888-b3a9853612c8"
+    }
+  },
+  {
+    "id": "8b2c4508-ea66-4145-87fe-3ad427e3b1e4",
+    "name": "Nyarusange",
+    "district": {
+      "id": "693af282-a890-4808-8888-b3a9853612c8"
+    }
+  },
+  {
+    "id": "d339a60b-c7b3-4e0c-82d8-86c11f0cecb2",
+    "name": "Rongi",
+    "district": {
+      "id": "693af282-a890-4808-8888-b3a9853612c8"
+    }
+  },
+  {
+    "id": "374eb123-e4e2-4d2a-a2c0-bc7de2d15921",
+    "name": "Rugendabari",
+    "district": {
+      "id": "693af282-a890-4808-8888-b3a9853612c8"
+    }
+  },
+  {
+    "id": "42c306bd-c38e-47ef-8d65-cb8a40fed573",
+    "name": "Shyogwe",
+    "district": {
+      "id": "693af282-a890-4808-8888-b3a9853612c8"
+    }
+  },
+  {
+    "id": "56157722-5549-414b-9ed8-e4a24b761557",
+    "name": "Gacurabwenge",
+    "district": {
+      "id": "d19d4306-5c14-45fb-9980-7f7313c166a1"
+    }
+  },
+  {
+    "id": "e948cab3-b650-406e-b663-575e0809cfc5",
+    "name": "Karama",
+    "district": {
+      "id": "d19d4306-5c14-45fb-9980-7f7313c166a1"
+    }
+  },
+  {
+    "id": "3643deac-2aeb-4e0f-be3c-98ee24e556ca",
+    "name": "Kayenzi",
+    "district": {
+      "id": "d19d4306-5c14-45fb-9980-7f7313c166a1"
+    }
+  },
+  {
+    "id": "7a11074c-ad11-43d5-b076-16de822e4136",
+    "name": "Kayumbu",
+    "district": {
+      "id": "d19d4306-5c14-45fb-9980-7f7313c166a1"
+    }
+  },
+  {
+    "id": "0afcbf6e-e551-4838-b00a-c8e6a1b40f74",
+    "name": "Mugina",
+    "district": {
+      "id": "d19d4306-5c14-45fb-9980-7f7313c166a1"
+    }
+  },
+  {
+    "id": "0166463c-6669-48bf-ba2e-15e3095c8176",
+    "name": "Musambira",
+    "district": {
+      "id": "d19d4306-5c14-45fb-9980-7f7313c166a1"
+    }
+  },
+  {
+    "id": "72218ff0-24e3-4826-bb47-ef619c06c9d4",
+    "name": "Ngamba",
+    "district": {
+      "id": "d19d4306-5c14-45fb-9980-7f7313c166a1"
+    }
+  },
+  {
+    "id": "fd35edc4-2c8b-4302-a09b-e120eb3825eb",
+    "name": "Nyamiyaga",
+    "district": {
+      "id": "d19d4306-5c14-45fb-9980-7f7313c166a1"
+    }
+  },
+  {
+    "id": "2107da96-ab0f-4ce3-a9fd-19f362a9e9dc",
+    "name": "Nyarubaka",
+    "district": {
+      "id": "d19d4306-5c14-45fb-9980-7f7313c166a1"
+    }
+  },
+  {
+    "id": "4fcb3734-b269-4ba7-bd42-241191da122f",
+    "name": "Rugarika",
+    "district": {
+      "id": "d19d4306-5c14-45fb-9980-7f7313c166a1"
+    }
+  },
+  {
+    "id": "7c8d96d5-3f01-4f5a-ba86-f0170802d6bf",
+    "name": "Rukoma",
+    "district": {
+      "id": "d19d4306-5c14-45fb-9980-7f7313c166a1"
+    }
+  },
+  {
+    "id": "5ddc2779-aeb3-4bcf-96e2-15002c78ce02",
+    "name": "Runda",
+    "district": {
+      "id": "d19d4306-5c14-45fb-9980-7f7313c166a1"
+    }
+  },
+  {
+    "id": "79c39d3b-8bef-4ca0-800e-3bbd0207cf4a",
+    "name": "Bwishyura",
+    "district": {
+      "id": "51768986-1785-448b-880d-5697ce1353dd"
+    }
+  },
+  {
+    "id": "4d8612e6-b0e9-4007-b0fd-aea008d14ccf",
+    "name": "Gashari",
+    "district": {
+      "id": "51768986-1785-448b-880d-5697ce1353dd"
+    }
+  },
+  {
+    "id": "d1fc2972-e4cb-4a67-ba20-0d9245698c7f",
+    "name": "Gishyita",
+    "district": {
+      "id": "51768986-1785-448b-880d-5697ce1353dd"
+    }
+  },
+  {
+    "id": "13fdff73-7fef-4e16-81b5-7a6f23c96a7a",
+    "name": "Gitesi",
+    "district": {
+      "id": "51768986-1785-448b-880d-5697ce1353dd"
+    }
+  },
+  {
+    "id": "01399a46-1bf5-4314-8a3a-59be13fc89c1",
+    "name": "Mubuga",
+    "district": {
+      "id": "51768986-1785-448b-880d-5697ce1353dd"
+    }
+  },
+  {
+    "id": "bed136d8-d66f-4cb2-819f-ce56a261a92a",
+    "name": "Murambi",
+    "district": {
+      "id": "51768986-1785-448b-880d-5697ce1353dd"
+    }
+  },
+  {
+    "id": "9a9bf625-31c2-468b-b881-90af570683bd",
+    "name": "Murundi",
+    "district": {
+      "id": "51768986-1785-448b-880d-5697ce1353dd"
+    }
+  },
+  {
+    "id": "e8ab9b29-fc87-499e-8857-179233ea8f26",
+    "name": "Mutuntu",
+    "district": {
+      "id": "51768986-1785-448b-880d-5697ce1353dd"
+    }
+  },
+  {
+    "id": "e3743c97-fb3f-420a-a93f-6943597c2781",
+    "name": "Rubengera",
+    "district": {
+      "id": "51768986-1785-448b-880d-5697ce1353dd"
+    }
+  },
+  {
+    "id": "a4a502de-f17b-4c1e-80b4-d01e4c400b92",
+    "name": "Rugabano",
+    "district": {
+      "id": "51768986-1785-448b-880d-5697ce1353dd"
+    }
+  },
+  {
+    "id": "e4d55b7c-fae6-47a5-b39e-00a1405fa9c6",
+    "name": "Ruganda",
+    "district": {
+      "id": "51768986-1785-448b-880d-5697ce1353dd"
+    }
+  },
+  {
+    "id": "ed584b3a-2e32-4d6f-9e23-6d75581b460b",
+    "name": "Rwankuba",
+    "district": {
+      "id": "51768986-1785-448b-880d-5697ce1353dd"
+    }
+  },
+  {
+    "id": "e39d0296-5dd0-4ebd-9beb-2b93d014c934",
+    "name": "Twumba",
+    "district": {
+      "id": "51768986-1785-448b-880d-5697ce1353dd"
+    }
+  },
+  {
+    "id": "7ace94b1-33e6-4cbe-814c-46fef25ddf11",
+    "name": "Boneza",
+    "district": {
+      "id": "b4262fc2-bc02-4251-9ddc-589466762a88"
+    }
+  },
+  {
+    "id": "1f181d2c-6889-4821-8a68-382036d97286",
+    "name": "Gihango",
+    "district": {
+      "id": "b4262fc2-bc02-4251-9ddc-589466762a88"
+    }
+  },
+  {
+    "id": "2cb92b2a-25e7-4383-a0c5-e66fba234f0c",
+    "name": "Kigeyo",
+    "district": {
+      "id": "b4262fc2-bc02-4251-9ddc-589466762a88"
+    }
+  },
+  {
+    "id": "b46dbc19-da40-4bdb-96be-f6aeb1adc2ab",
+    "name": "Kivumu",
+    "district": {
+      "id": "b4262fc2-bc02-4251-9ddc-589466762a88"
+    }
+  },
+  {
+    "id": "8cd9ce62-31a8-44e9-b46b-0600b1dcd758",
+    "name": "Manihira",
+    "district": {
+      "id": "b4262fc2-bc02-4251-9ddc-589466762a88"
+    }
+  },
+  {
+    "id": "5e530318-cb63-41b3-a126-0d80239989f9",
+    "name": "Mukura",
+    "district": {
+      "id": "b4262fc2-bc02-4251-9ddc-589466762a88"
+    }
+  },
+  {
+    "id": "fe8d2418-2484-4173-8a80-ca9424a64772",
+    "name": "Murunda",
+    "district": {
+      "id": "b4262fc2-bc02-4251-9ddc-589466762a88"
+    }
+  },
+  {
+    "id": "85430f6e-8ddb-4c1b-8a63-a3d2f7d9e436",
+    "name": "Musasa",
+    "district": {
+      "id": "b4262fc2-bc02-4251-9ddc-589466762a88"
+    }
+  },
+  {
+    "id": "16c6b98e-0df5-4659-8f55-33205b61d134",
+    "name": "Mushonyi",
+    "district": {
+      "id": "b4262fc2-bc02-4251-9ddc-589466762a88"
+    }
+  },
+  {
+    "id": "76ebfb82-1e0e-4235-b070-c8493f0248ef",
+    "name": "Mushubati",
+    "district": {
+      "id": "b4262fc2-bc02-4251-9ddc-589466762a88"
+    }
+  },
+  {
+    "id": "8caa2866-6c33-405e-b42b-21afa8e4c72c",
+    "name": "Nyabirasi",
+    "district": {
+      "id": "b4262fc2-bc02-4251-9ddc-589466762a88"
+    }
+  },
+  {
+    "id": "06d7c419-5de9-4a81-b6f3-66a34c5109f7",
+    "name": "Ruhango",
+    "district": {
+      "id": "b4262fc2-bc02-4251-9ddc-589466762a88"
+    }
+  },
+  {
+    "id": "bd38f31a-b233-4e5f-848e-bf12a632d942",
+    "name": "Rusebeya",
+    "district": {
+      "id": "b4262fc2-bc02-4251-9ddc-589466762a88"
+    }
+  },
+  {
+    "id": "789325db-829a-4aab-825a-781df54f45d4",
+    "name": "Bugeshi",
+    "district": {
+      "id": "48d3d8d4-2c9e-4e69-9e9a-e52b1ba849ce"
+    }
+  },
+  {
+    "id": "8f570827-759e-447c-bdeb-36e13a61b3c7",
+    "name": "Busasamana",
+    "district": {
+      "id": "48d3d8d4-2c9e-4e69-9e9a-e52b1ba849ce"
+    }
+  },
+  {
+    "id": "47de138a-9628-4115-a792-da93e5dddbe5",
+    "name": "Cyanzarwe",
+    "district": {
+      "id": "48d3d8d4-2c9e-4e69-9e9a-e52b1ba849ce"
+    }
+  },
+  {
+    "id": "4548feee-ba9a-420b-b844-1f37e69ed875",
+    "name": "Gisenyi",
+    "district": {
+      "id": "48d3d8d4-2c9e-4e69-9e9a-e52b1ba849ce"
+    }
+  },
+  {
+    "id": "e9634e55-f12b-46a5-a6c0-4c0460326671",
+    "name": "Kanama",
+    "district": {
+      "id": "48d3d8d4-2c9e-4e69-9e9a-e52b1ba849ce"
+    }
+  },
+  {
+    "id": "4f4f5169-d495-47ae-9312-fa7bc4aa8eee",
+    "name": "Kanzenze",
+    "district": {
+      "id": "48d3d8d4-2c9e-4e69-9e9a-e52b1ba849ce"
+    }
+  },
+  {
+    "id": "4259bf5c-1611-47b7-b652-c009d89384e8",
+    "name": "Mudende",
+    "district": {
+      "id": "48d3d8d4-2c9e-4e69-9e9a-e52b1ba849ce"
+    }
+  },
+  {
+    "id": "edc1d7e7-109b-4f5b-9bc2-2c9f107ba134",
+    "name": "Nyakiriba",
+    "district": {
+      "id": "48d3d8d4-2c9e-4e69-9e9a-e52b1ba849ce"
+    }
+  },
+  {
+    "id": "d8d59a46-48b9-4203-a05b-6675fedb0dda",
+    "name": "Nyamyumba",
+    "district": {
+      "id": "48d3d8d4-2c9e-4e69-9e9a-e52b1ba849ce"
+    }
+  },
+  {
+    "id": "b593c968-1035-4664-bd93-fb8d67c254dd",
+    "name": "Nyundo",
+    "district": {
+      "id": "48d3d8d4-2c9e-4e69-9e9a-e52b1ba849ce"
+    }
+  },
+  {
+    "id": "d2cd6089-5e5d-4bae-99cd-4580663df9bb",
+    "name": "Rubavu",
+    "district": {
+      "id": "48d3d8d4-2c9e-4e69-9e9a-e52b1ba849ce"
+    }
+  },
+  {
+    "id": "6bab1367-07ca-4d57-b422-e08dcc376f10",
+    "name": "Rugerero",
+    "district": {
+      "id": "48d3d8d4-2c9e-4e69-9e9a-e52b1ba849ce"
+    }
+  },
+  {
+    "id": "6558f1a8-c308-4083-983c-b915d430bd22",
+    "name": "Bigogwe",
+    "district": {
+      "id": "68d36c14-9120-4776-b073-ffaeed08f7a3"
+    }
+  },
+  {
+    "id": "9fecc553-ef1c-4dd3-bf6e-42ef30a23782",
+    "name": "Jenda",
+    "district": {
+      "id": "68d36c14-9120-4776-b073-ffaeed08f7a3"
+    }
+  },
+  {
+    "id": "7b9f5cc6-cb64-4c92-8b7b-9ad949de71d4",
+    "name": "Jomba",
+    "district": {
+      "id": "68d36c14-9120-4776-b073-ffaeed08f7a3"
+    }
+  },
+  {
+    "id": "8cd109b7-8fb7-4ebc-9746-ca910f6cd1ef",
+    "name": "Kabatwa",
+    "district": {
+      "id": "68d36c14-9120-4776-b073-ffaeed08f7a3"
+    }
+  },
+  {
+    "id": "ce27636d-4614-409e-8601-6ef9abe05ac6",
+    "name": "Karago",
+    "district": {
+      "id": "68d36c14-9120-4776-b073-ffaeed08f7a3"
+    }
+  },
+  {
+    "id": "d0392915-a086-4114-8955-c7fe09997d8a",
+    "name": "Kintobo",
+    "district": {
+      "id": "68d36c14-9120-4776-b073-ffaeed08f7a3"
+    }
+  },
+  {
+    "id": "f07935cf-e5ce-4c8e-bea4-17910b3b1937",
+    "name": "Mukamira",
+    "district": {
+      "id": "68d36c14-9120-4776-b073-ffaeed08f7a3"
+    }
+  },
+  {
+    "id": "ab550084-f920-4f3d-87c1-de632d14275f",
+    "name": "Muringa",
+    "district": {
+      "id": "68d36c14-9120-4776-b073-ffaeed08f7a3"
+    }
+  },
+  {
+    "id": "1ded280c-794d-4df3-b136-5d2694976f5e",
+    "name": "Rambura",
+    "district": {
+      "id": "68d36c14-9120-4776-b073-ffaeed08f7a3"
+    }
+  },
+  {
+    "id": "e28daf24-ad15-4340-9b46-4c4596d93c77",
+    "name": "Rugera",
+    "district": {
+      "id": "68d36c14-9120-4776-b073-ffaeed08f7a3"
+    }
+  },
+  {
+    "id": "a62f04cf-e2e9-4967-9d2a-33109c6bad64",
+    "name": "Rurembo",
+    "district": {
+      "id": "68d36c14-9120-4776-b073-ffaeed08f7a3"
+    }
+  },
+  {
+    "id": "7f3d61f9-8389-4ae2-9d5a-0b0f1f89114f",
+    "name": "Shyira",
+    "district": {
+      "id": "68d36c14-9120-4776-b073-ffaeed08f7a3"
+    }
+  },
+  {
+    "id": "b89d83d2-08ed-42d4-b2ba-1253df1d6bd5",
+    "name": "BWIRA",
+    "district": {
+      "id": "cfcffcf9-a635-4634-9a45-cfe68a0fc155"
+    }
+  },
+  {
+    "id": "5cc4dbb7-8437-491a-9c03-619d9916b92a",
+    "name": "GATUMBA",
+    "district": {
+      "id": "cfcffcf9-a635-4634-9a45-cfe68a0fc155"
+    }
+  },
+  {
+    "id": "6620cbb2-cb94-4b3e-a4f4-ee372e1c4564",
+    "name": "HINDIRO",
+    "district": {
+      "id": "cfcffcf9-a635-4634-9a45-cfe68a0fc155"
+    }
+  },
+  {
+    "id": "e2470ce7-1d90-4fe3-ad33-845f4b99a27a",
+    "name": "KABAYA",
+    "district": {
+      "id": "cfcffcf9-a635-4634-9a45-cfe68a0fc155"
+    }
+  },
+  {
+    "id": "5b9148e0-90b8-42d9-a6d9-78fb26e90264",
+    "name": "KAGEYO",
+    "district": {
+      "id": "cfcffcf9-a635-4634-9a45-cfe68a0fc155"
+    }
+  },
+  {
+    "id": "6832f777-51d1-4ef2-9bd2-faa95c6ac672",
+    "name": "KAVUMU",
+    "district": {
+      "id": "cfcffcf9-a635-4634-9a45-cfe68a0fc155"
+    }
+  },
+  {
+    "id": "d36844c0-bf7f-4abe-938c-d4cc26b7309d",
+    "name": "MATYAZO",
+    "district": {
+      "id": "cfcffcf9-a635-4634-9a45-cfe68a0fc155"
+    }
+  },
+  {
+    "id": "31ade882-347c-474a-8981-008f8537fce3",
+    "name": "MUHANDA",
+    "district": {
+      "id": "cfcffcf9-a635-4634-9a45-cfe68a0fc155"
+    }
+  },
+  {
+    "id": "514ce34a-5671-4f93-a2de-3f0736951023",
+    "name": "MUHORORO",
+    "district": {
+      "id": "cfcffcf9-a635-4634-9a45-cfe68a0fc155"
+    }
+  },
+  {
+    "id": "c2a2c030-d1de-4a77-8375-2b15976df790",
+    "name": "NDARO",
+    "district": {
+      "id": "cfcffcf9-a635-4634-9a45-cfe68a0fc155"
+    }
+  },
+  {
+    "id": "0dda005f-f334-4744-b923-5232ef639869",
+    "name": "NGORORERO",
+    "district": {
+      "id": "cfcffcf9-a635-4634-9a45-cfe68a0fc155"
+    }
+  },
+  {
+    "id": "9bdb21d5-3129-4800-bc8d-5e0c7c1d55c0",
+    "name": "NYANGE",
+    "district": {
+      "id": "cfcffcf9-a635-4634-9a45-cfe68a0fc155"
+    }
+  },
+  {
+    "id": "352e40f2-c9ac-44e2-ad4a-c624c94433b0",
+    "name": "SOVU",
+    "district": {
+      "id": "cfcffcf9-a635-4634-9a45-cfe68a0fc155"
+    }
+  },
+  {
+    "id": "e548b813-26fb-4d0f-b022-3ae6b419d88e",
+    "name": "Bugarama",
+    "district": {
+      "id": "24eb9da5-2b86-498f-9c53-1bbdf6379f53"
+    }
+  },
+  {
+    "id": "b28ea760-e0f3-4cd1-991c-d981fc55d80f",
+    "name": "Butare",
+    "district": {
+      "id": "24eb9da5-2b86-498f-9c53-1bbdf6379f53"
+    }
+  },
+  {
+    "id": "9f17807f-3190-4f7c-937f-c906f7974409",
+    "name": "Bweyeye",
+    "district": {
+      "id": "24eb9da5-2b86-498f-9c53-1bbdf6379f53"
+    }
+  },
+  {
+    "id": "581637d9-eb72-4fcd-b91a-cc013ce1b231",
+    "name": "Gashonga",
+    "district": {
+      "id": "24eb9da5-2b86-498f-9c53-1bbdf6379f53"
+    }
+  },
+  {
+    "id": "8cef6608-0de5-493b-9201-f67dd02707fe",
+    "name": "Giheke",
+    "district": {
+      "id": "24eb9da5-2b86-498f-9c53-1bbdf6379f53"
+    }
+  },
+  {
+    "id": "596457af-e635-48ca-b8b8-65c42f543c95",
+    "name": "Gihundwe",
+    "district": {
+      "id": "24eb9da5-2b86-498f-9c53-1bbdf6379f53"
+    }
+  },
+  {
+    "id": "05daa36a-e761-4eb7-9b3b-a3f3e7f90bb8",
+    "name": "Gikundamvura",
+    "district": {
+      "id": "24eb9da5-2b86-498f-9c53-1bbdf6379f53"
+    }
+  },
+  {
+    "id": "3ae38562-60ce-4aeb-9971-cff7cb65713b",
+    "name": "Gitambi",
+    "district": {
+      "id": "24eb9da5-2b86-498f-9c53-1bbdf6379f53"
+    }
+  },
+  {
+    "id": "1a724b67-2e17-4de8-a978-e4ae3c38a20c",
+    "name": "Kamembe",
+    "district": {
+      "id": "24eb9da5-2b86-498f-9c53-1bbdf6379f53"
+    }
+  },
+  {
+    "id": "92672665-9a54-4acc-84c8-fd528ed447c2",
+    "name": "Muganza",
+    "district": {
+      "id": "24eb9da5-2b86-498f-9c53-1bbdf6379f53"
+    }
+  },
+  {
+    "id": "3783c03d-0a6b-4a17-a942-02db0d15ec7b",
+    "name": "Mururu",
+    "district": {
+      "id": "24eb9da5-2b86-498f-9c53-1bbdf6379f53"
+    }
+  },
+  {
+    "id": "8fa26534-1901-4d2a-8ef0-9a6bf735c06f",
+    "name": "Nkanka",
+    "district": {
+      "id": "24eb9da5-2b86-498f-9c53-1bbdf6379f53"
+    }
+  },
+  {
+    "id": "3e5ee38d-d36f-464c-9137-86edca6f907c",
+    "name": "Nkombo",
+    "district": {
+      "id": "24eb9da5-2b86-498f-9c53-1bbdf6379f53"
+    }
+  },
+  {
+    "id": "cd856066-26e1-4ac2-894d-37933ff65a00",
+    "name": "Nkungu",
+    "district": {
+      "id": "24eb9da5-2b86-498f-9c53-1bbdf6379f53"
+    }
+  },
+  {
+    "id": "d0dc1390-49ab-482d-8dd2-38d8f05f4394",
+    "name": "Nyakabuye",
+    "district": {
+      "id": "24eb9da5-2b86-498f-9c53-1bbdf6379f53"
+    }
+  },
+  {
+    "id": "7423aa4f-58cd-4892-b35e-34795862c7bd",
+    "name": "Nyakarenzo",
+    "district": {
+      "id": "24eb9da5-2b86-498f-9c53-1bbdf6379f53"
+    }
+  },
+  {
+    "id": "628b77f8-d73f-4cd7-bce1-560a8aa97f81",
+    "name": "Nzahaha",
+    "district": {
+      "id": "24eb9da5-2b86-498f-9c53-1bbdf6379f53"
+    }
+  },
+  {
+    "id": "9704a601-8e00-430e-9cb9-43d0670a4cea",
+    "name": "Rwimbogo",
+    "district": {
+      "id": "24eb9da5-2b86-498f-9c53-1bbdf6379f53"
+    }
+  },
+  {
+    "id": "cdd43e79-6945-44c0-aa36-932e185433e5",
+    "name": "Bushekeri",
+    "district": {
+      "id": "4612fc50-d9db-4fae-ac4c-a3e1dc575076"
+    }
+  },
+  {
+    "id": "026dfa6d-8425-4632-b343-59d44d4d4f49",
+    "name": "Bushenge",
+    "district": {
+      "id": "4612fc50-d9db-4fae-ac4c-a3e1dc575076"
+    }
+  },
+  {
+    "id": "2d9740b2-1b1e-4cd2-8786-fcbd63599a0c",
+    "name": "Cyato",
+    "district": {
+      "id": "4612fc50-d9db-4fae-ac4c-a3e1dc575076"
+    }
+  },
+  {
+    "id": "47ca3784-9ae6-44eb-9439-cd85c9cf56c8",
+    "name": "Gihombo",
+    "district": {
+      "id": "4612fc50-d9db-4fae-ac4c-a3e1dc575076"
+    }
+  },
+  {
+    "id": "654a8456-42f0-474c-a37d-07239e8f491c",
+    "name": "Kagano",
+    "district": {
+      "id": "4612fc50-d9db-4fae-ac4c-a3e1dc575076"
+    }
+  },
+  {
+    "id": "567f5c40-94bd-4668-9c6e-a137e8320518",
+    "name": "Kanjongo",
+    "district": {
+      "id": "4612fc50-d9db-4fae-ac4c-a3e1dc575076"
+    }
+  },
+  {
+    "id": "47463444-6bef-4277-8655-22dc1c1e096e",
+    "name": "Karambi",
+    "district": {
+      "id": "4612fc50-d9db-4fae-ac4c-a3e1dc575076"
+    }
+  },
+  {
+    "id": "b9b7f212-5375-4d1d-8dda-d3bb123ed8ca",
+    "name": "Karengera",
+    "district": {
+      "id": "4612fc50-d9db-4fae-ac4c-a3e1dc575076"
+    }
+  },
+  {
+    "id": "70e00f87-66b1-4426-95a5-9bb1d36e206e",
+    "name": "Kirimbi",
+    "district": {
+      "id": "4612fc50-d9db-4fae-ac4c-a3e1dc575076"
+    }
+  },
+  {
+    "id": "c9fd02d1-48c0-4147-a1db-7d3cb4cb3964",
+    "name": "Macuba",
+    "district": {
+      "id": "4612fc50-d9db-4fae-ac4c-a3e1dc575076"
+    }
+  },
+  {
+    "id": "2472b220-073c-4ea4-b279-48a1d1eef3c9",
+    "name": "Mahembe",
+    "district": {
+      "id": "4612fc50-d9db-4fae-ac4c-a3e1dc575076"
+    }
+  },
+  {
+    "id": "7a2d7b2d-151f-4508-8105-b2a3ceafe97c",
+    "name": "Nyabitekeri",
+    "district": {
+      "id": "4612fc50-d9db-4fae-ac4c-a3e1dc575076"
+    }
+  },
+  {
+    "id": "a549b993-47b3-410f-8040-1cd1f028869b",
+    "name": "Rangiro",
+    "district": {
+      "id": "4612fc50-d9db-4fae-ac4c-a3e1dc575076"
+    }
+  },
+  {
+    "id": "2e3e800e-be3c-427a-909e-f40eaa4b66fc",
+    "name": "Ruharambuga",
+    "district": {
+      "id": "4612fc50-d9db-4fae-ac4c-a3e1dc575076"
+    }
+  },
+  {
+    "id": "c7d6fe2e-1490-440e-9887-c76fb2aae2dd",
+    "name": "Shangi",
+    "district": {
+      "id": "4612fc50-d9db-4fae-ac4c-a3e1dc575076"
+    }
+  },
+  {
+    "id": "3264e5be-762c-41e0-ba6b-8414ef231015",
+    "name": "BASE",
+    "district": {
+      "id": "d250127f-6f9d-47f5-97bb-241738e53820"
+    }
+  },
+  {
+    "id": "2a81e9fc-eeee-40f6-867f-c1efb6beb9fd",
+    "name": "BUREGA",
+    "district": {
+      "id": "d250127f-6f9d-47f5-97bb-241738e53820"
+    }
+  },
+  {
+    "id": "d6ef1f3c-c596-4f9a-baef-5acde5be994b",
+    "name": "BUSHOKI",
+    "district": {
+      "id": "d250127f-6f9d-47f5-97bb-241738e53820"
+    }
+  },
+  {
+    "id": "ec4aa459-d7c0-4ba8-9a08-49985dd6916b",
+    "name": "BUYOGA",
+    "district": {
+      "id": "d250127f-6f9d-47f5-97bb-241738e53820"
+    }
+  },
+  {
+    "id": "3fb7cfd4-6668-4155-acee-97b8a6eda22e",
+    "name": "CYINZUZI",
+    "district": {
+      "id": "d250127f-6f9d-47f5-97bb-241738e53820"
+    }
+  },
+  {
+    "id": "fddc2092-e052-43f0-adc9-28528c58787b",
+    "name": "CYUNGO",
+    "district": {
+      "id": "d250127f-6f9d-47f5-97bb-241738e53820"
+    }
+  },
+  {
+    "id": "8697817a-f8fe-44b2-9faf-2bfcc95c9207",
+    "name": "KINIHIRA",
+    "district": {
+      "id": "d250127f-6f9d-47f5-97bb-241738e53820"
+    }
+  },
+  {
+    "id": "542048ed-110a-4d1f-bfb7-c016c2b1077a",
+    "name": "KISARO",
+    "district": {
+      "id": "d250127f-6f9d-47f5-97bb-241738e53820"
+    }
+  },
+  {
+    "id": "7f8a639d-b5dd-4785-b52e-5b6858e1866d",
+    "name": "MASORO",
+    "district": {
+      "id": "d250127f-6f9d-47f5-97bb-241738e53820"
+    }
+  },
+  {
+    "id": "a9dc0275-6841-4f8e-a23c-d89f18e7d9cc",
+    "name": "MBOGO",
+    "district": {
+      "id": "d250127f-6f9d-47f5-97bb-241738e53820"
+    }
+  },
+  {
+    "id": "2d34b0b0-90e8-4e61-bfd8-c5e9152067f6",
+    "name": "MURAMBI",
+    "district": {
+      "id": "d250127f-6f9d-47f5-97bb-241738e53820"
+    }
+  },
+  {
+    "id": "a2772693-b56a-4aa8-8484-1bda32e67493",
+    "name": "NGOMA",
+    "district": {
+      "id": "d250127f-6f9d-47f5-97bb-241738e53820"
+    }
+  },
+  {
+    "id": "1bd1224a-98f0-4cff-9d16-2c78ca5ea61f",
+    "name": "NTARABANA",
+    "district": {
+      "id": "d250127f-6f9d-47f5-97bb-241738e53820"
+    }
+  },
+  {
+    "id": "8979a1b3-5022-4bf4-8c67-e32c427b8ed1",
+    "name": "RUKOZO",
+    "district": {
+      "id": "d250127f-6f9d-47f5-97bb-241738e53820"
+    }
+  },
+  {
+    "id": "336a2bc0-92db-4bc8-9a47-7a0e8c674087",
+    "name": "RUSIGA",
+    "district": {
+      "id": "d250127f-6f9d-47f5-97bb-241738e53820"
+    }
+  },
+  {
+    "id": "688daaf7-906c-40f9-8339-3d1512ccda14",
+    "name": "SHYORONGI",
+    "district": {
+      "id": "d250127f-6f9d-47f5-97bb-241738e53820"
+    }
+  },
+  {
+    "id": "a0acebb8-6d7d-427a-9736-55f66d9cd514",
+    "name": "TUMBA",
+    "district": {
+      "id": "d250127f-6f9d-47f5-97bb-241738e53820"
+    }
+  },
+  {
+    "id": "5dc7ee79-bd3d-432b-ae88-6ef4bf080cd3",
+    "name": "Busengo ",
+    "district": {
+      "id": "08c62297-cc5f-457a-9212-f67d97f270b1"
+    }
+  },
+  {
+    "id": "fdb60524-d631-46fa-b803-e9b25442dec4",
+    "name": "Coko ",
+    "district": {
+      "id": "08c62297-cc5f-457a-9212-f67d97f270b1"
+    }
+  },
+  {
+    "id": "d4f99543-2cb5-4f65-aaf6-fed8af9a7787",
+    "name": "Cyabingo ",
+    "district": {
+      "id": "08c62297-cc5f-457a-9212-f67d97f270b1"
+    }
+  },
+  {
+    "id": "0e41e408-e71d-4b2b-8766-e348751d7f56",
+    "name": "Gakenke ",
+    "district": {
+      "id": "08c62297-cc5f-457a-9212-f67d97f270b1"
+    }
+  },
+  {
+    "id": "cd35cd6b-c415-4a3c-8279-e179ec0ca63e",
+    "name": "Gashenyi ",
+    "district": {
+      "id": "08c62297-cc5f-457a-9212-f67d97f270b1"
+    }
+  },
+  {
+    "id": "5e551116-584c-4ac0-8cc6-ac78067e29d9",
+    "name": "Janja ",
+    "district": {
+      "id": "08c62297-cc5f-457a-9212-f67d97f270b1"
+    }
+  },
+  {
+    "id": "f05b990e-ae45-4f52-92bb-9d64bc722526",
+    "name": "Kamubuga ",
+    "district": {
+      "id": "08c62297-cc5f-457a-9212-f67d97f270b1"
+    }
+  },
+  {
+    "id": "ca89db53-b80e-43b4-8086-1fab6c273a34",
+    "name": "Karambo ",
+    "district": {
+      "id": "08c62297-cc5f-457a-9212-f67d97f270b1"
+    }
+  },
+  {
+    "id": "33b3fd98-790e-45dd-9c7f-e2573c25fb73",
+    "name": "Kivuruga ",
+    "district": {
+      "id": "08c62297-cc5f-457a-9212-f67d97f270b1"
+    }
+  },
+  {
+    "id": "5dee0b6c-a9d4-4ff8-92d7-80eaced3871e",
+    "name": "Mataba ",
+    "district": {
+      "id": "08c62297-cc5f-457a-9212-f67d97f270b1"
+    }
+  },
+  {
+    "id": "1044503d-28fe-4ab6-9d50-38f44820ec0b",
+    "name": "Minazi ",
+    "district": {
+      "id": "08c62297-cc5f-457a-9212-f67d97f270b1"
+    }
+  },
+  {
+    "id": "f40e0477-2c8a-4351-989a-ec434adbe80b",
+    "name": "Mugunga ",
+    "district": {
+      "id": "08c62297-cc5f-457a-9212-f67d97f270b1"
+    }
+  },
+  {
+    "id": "8b92d8ad-7d45-48c2-a548-9457a63f10dc",
+    "name": "Muhondo ",
+    "district": {
+      "id": "08c62297-cc5f-457a-9212-f67d97f270b1"
+    }
+  },
+  {
+    "id": "48614a67-8965-49dc-8096-d3d32e7688ff",
+    "name": "Muyongwe ",
+    "district": {
+      "id": "08c62297-cc5f-457a-9212-f67d97f270b1"
+    }
+  },
+  {
+    "id": "41d4fd61-1878-43dd-b279-d35e40e4fc1f",
+    "name": "Muzo ",
+    "district": {
+      "id": "08c62297-cc5f-457a-9212-f67d97f270b1"
+    }
+  },
+  {
+    "id": "b5702108-cadf-4ff6-aed6-b7e38d723278",
+    "name": "Nemba ",
+    "district": {
+      "id": "08c62297-cc5f-457a-9212-f67d97f270b1"
+    }
+  },
+  {
+    "id": "19ce24de-5c76-497c-adb0-c768aa35a7cc",
+    "name": "Ruli ",
+    "district": {
+      "id": "08c62297-cc5f-457a-9212-f67d97f270b1"
+    }
+  },
+  {
+    "id": "cd88009d-2fe6-4063-8d56-a1dc11c826b6",
+    "name": "Rusasa ",
+    "district": {
+      "id": "08c62297-cc5f-457a-9212-f67d97f270b1"
+    }
+  },
+  {
+    "id": "ac2cf401-303a-4f01-b1af-1da62170b183",
+    "name": "Rushashi ",
+    "district": {
+      "id": "08c62297-cc5f-457a-9212-f67d97f270b1"
+    }
+  },
+  {
+    "id": "506909ee-d5f3-4376-bc3d-fe20024cf1b7",
+    "name": "Busogo",
+    "district": {
+      "id": "c96960a4-faa9-4a81-8776-ff28c948f4e1"
+    }
+  },
+  {
+    "id": "ffe6c33f-85ef-44e8-a9e7-b18394e0d0c4",
+    "name": "Cyuve",
+    "district": {
+      "id": "c96960a4-faa9-4a81-8776-ff28c948f4e1"
+    }
+  },
+  {
+    "id": "5af0d9b4-13c8-4556-be39-a519a2d044c3",
+    "name": "Gacaca",
+    "district": {
+      "id": "c96960a4-faa9-4a81-8776-ff28c948f4e1"
+    }
+  },
+  {
+    "id": "eb4abe67-d85f-404d-8317-7778b81f8a07",
+    "name": "Gashaki",
+    "district": {
+      "id": "c96960a4-faa9-4a81-8776-ff28c948f4e1"
+    }
+  },
+  {
+    "id": "e21f2573-c4a5-407f-b64e-2e28e654a43b",
+    "name": "Gataraga",
+    "district": {
+      "id": "c96960a4-faa9-4a81-8776-ff28c948f4e1"
+    }
+  },
+  {
+    "id": "a93690de-ca81-47fc-aad3-4fe975888613",
+    "name": "Kimonyi",
+    "district": {
+      "id": "c96960a4-faa9-4a81-8776-ff28c948f4e1"
+    }
+  },
+  {
+    "id": "8913b6cd-ac84-4f6f-97cc-07e5cc2d4f8c",
+    "name": "Kinigi",
+    "district": {
+      "id": "c96960a4-faa9-4a81-8776-ff28c948f4e1"
+    }
+  },
+  {
+    "id": "d4f2ef17-9b2a-4ed3-9db2-0a67ab77718f",
+    "name": "Muhoza",
+    "district": {
+      "id": "c96960a4-faa9-4a81-8776-ff28c948f4e1"
+    }
+  },
+  {
+    "id": "61239692-ecc8-4234-bb3b-9660aae7a542",
+    "name": "Muko",
+    "district": {
+      "id": "c96960a4-faa9-4a81-8776-ff28c948f4e1"
+    }
+  },
+  {
+    "id": "199facdd-12a0-4421-b26a-251747390f08",
+    "name": "Musanze",
+    "district": {
+      "id": "c96960a4-faa9-4a81-8776-ff28c948f4e1"
+    }
+  },
+  {
+    "id": "8af5c9b2-88b1-434b-a46f-62cc66e78364",
+    "name": "Nkotsi",
+    "district": {
+      "id": "c96960a4-faa9-4a81-8776-ff28c948f4e1"
+    }
+  },
+  {
+    "id": "0814401a-c065-4f12-96f5-ad7d82a933f6",
+    "name": "Nyange",
+    "district": {
+      "id": "c96960a4-faa9-4a81-8776-ff28c948f4e1"
+    }
+  },
+  {
+    "id": "3ed61179-e65e-494f-ae8c-ef6cfead330d",
+    "name": "Remera",
+    "district": {
+      "id": "c96960a4-faa9-4a81-8776-ff28c948f4e1"
+    }
+  },
+  {
+    "id": "a1006aea-ec77-4817-b4df-8ccbc0ba0c36",
+    "name": "Rwaza",
+    "district": {
+      "id": "c96960a4-faa9-4a81-8776-ff28c948f4e1"
+    }
+  },
+  {
+    "id": "716eff83-ff54-41c6-8034-0e112b857065",
+    "name": "Shingiro",
+    "district": {
+      "id": "c96960a4-faa9-4a81-8776-ff28c948f4e1"
+    }
+  },
+  {
+    "id": "5e573214-4935-4acf-b94e-a051f46ec504",
+    "name": "Bungwe",
+    "district": {
+      "id": "268c8edf-056a-4c54-84f2-7cb0df6162fb"
+    }
+  },
+  {
+    "id": "9a042458-c950-4840-bd93-929c89e37ed9",
+    "name": "Butaro",
+    "district": {
+      "id": "268c8edf-056a-4c54-84f2-7cb0df6162fb"
+    }
+  },
+  {
+    "id": "48706c29-7078-4b56-8fd2-730c69e60f16",
+    "name": "Cyanika",
+    "district": {
+      "id": "268c8edf-056a-4c54-84f2-7cb0df6162fb"
+    }
+  },
+  {
+    "id": "3467bf4f-18b7-43b5-9c78-5aace7d50fb8",
+    "name": "Cyeru",
+    "district": {
+      "id": "268c8edf-056a-4c54-84f2-7cb0df6162fb"
+    }
+  },
+  {
+    "id": "9ea1133c-0f6a-4527-9f30-0d0e6879f29f",
+    "name": "Gahunga",
+    "district": {
+      "id": "268c8edf-056a-4c54-84f2-7cb0df6162fb"
+    }
+  },
+  {
+    "id": "d3432466-b222-4255-b382-17f1c16d43a7",
+    "name": "Gatebe",
+    "district": {
+      "id": "268c8edf-056a-4c54-84f2-7cb0df6162fb"
+    }
+  },
+  {
+    "id": "69bf0f86-4318-4106-bd2e-53d0df400289",
+    "name": "Gitovu",
+    "district": {
+      "id": "268c8edf-056a-4c54-84f2-7cb0df6162fb"
+    }
+  },
+  {
+    "id": "b6b2a9dc-fc76-46e0-8bc1-25fae4781345",
+    "name": "Kagogo",
+    "district": {
+      "id": "268c8edf-056a-4c54-84f2-7cb0df6162fb"
+    }
+  },
+  {
+    "id": "bc9b4c8f-3ef0-4d9d-8e67-1bf19556fbbe",
+    "name": "Kinoni",
+    "district": {
+      "id": "268c8edf-056a-4c54-84f2-7cb0df6162fb"
+    }
+  },
+  {
+    "id": "fe9872ff-4f4a-49ac-b9c9-b800f9b20bdb",
+    "name": "Kinyababa",
+    "district": {
+      "id": "268c8edf-056a-4c54-84f2-7cb0df6162fb"
+    }
+  },
+  {
+    "id": "c5419197-a0e0-489f-a122-36cfb9df7e77",
+    "name": "Kivuye",
+    "district": {
+      "id": "268c8edf-056a-4c54-84f2-7cb0df6162fb"
+    }
+  },
+  {
+    "id": "172eb4fb-fe6e-4b33-93bf-721584134ea5",
+    "name": "Nemba",
+    "district": {
+      "id": "268c8edf-056a-4c54-84f2-7cb0df6162fb"
+    }
+  },
+  {
+    "id": "a234dd20-7a8b-4a2d-9650-10df5b047ae3",
+    "name": "Rugarama",
+    "district": {
+      "id": "268c8edf-056a-4c54-84f2-7cb0df6162fb"
+    }
+  },
+  {
+    "id": "f3d1b0d0-dff7-4102-a82a-10b324cfb1e0",
+    "name": "Rugengabari",
+    "district": {
+      "id": "268c8edf-056a-4c54-84f2-7cb0df6162fb"
+    }
+  },
+  {
+    "id": "faf929f8-a151-4d7c-b3e7-54403593257e",
+    "name": "Ruhunde",
+    "district": {
+      "id": "268c8edf-056a-4c54-84f2-7cb0df6162fb"
+    }
+  },
+  {
+    "id": "83ea04b2-036b-445f-b6d9-7f9835f56283",
+    "name": "Rusarabuye",
+    "district": {
+      "id": "268c8edf-056a-4c54-84f2-7cb0df6162fb"
+    }
+  },
+  {
+    "id": "32bd4036-aa88-4b98-8af7-920596031590",
+    "name": "Rwerere",
+    "district": {
+      "id": "268c8edf-056a-4c54-84f2-7cb0df6162fb"
+    }
+  },
+  {
+    "id": "ba67908d-cea0-4389-aaf7-55920cd8b8b7",
+    "name": "Bukure",
+    "district": {
+      "id": "cb42f768-ba45-4016-a9c8-f11bd77e60db"
+    }
+  },
+  {
+    "id": "bf4f2116-8806-46e2-9fca-6e35e61ea1f8",
+    "name": "Bwisige",
+    "district": {
+      "id": "cb42f768-ba45-4016-a9c8-f11bd77e60db"
+    }
+  },
+  {
+    "id": "e5afb49a-9b98-4ae7-a177-6919d2916d13",
+    "name": "Byumba",
+    "district": {
+      "id": "cb42f768-ba45-4016-a9c8-f11bd77e60db"
+    }
+  },
+  {
+    "id": "983ff935-a87d-4500-83a0-f8dacb228f05",
+    "name": "Cyumba",
+    "district": {
+      "id": "cb42f768-ba45-4016-a9c8-f11bd77e60db"
+    }
+  },
+  {
+    "id": "6deb43ad-0679-4716-b4a8-f6d64a7c3b02",
+    "name": "Giti",
+    "district": {
+      "id": "cb42f768-ba45-4016-a9c8-f11bd77e60db"
+    }
+  },
+  {
+    "id": "52269987-634a-4f66-9703-1f66ec82c32f",
+    "name": "Kageyo",
+    "district": {
+      "id": "cb42f768-ba45-4016-a9c8-f11bd77e60db"
+    }
+  },
+  {
+    "id": "090276ac-37cb-45fa-ab32-6b1f85498937",
+    "name": "Kaniga",
+    "district": {
+      "id": "cb42f768-ba45-4016-a9c8-f11bd77e60db"
+    }
+  },
+  {
+    "id": "08d25bd0-4a5a-4858-bca8-270e33f5b672",
+    "name": "Manyagiro",
+    "district": {
+      "id": "cb42f768-ba45-4016-a9c8-f11bd77e60db"
+    }
+  },
+  {
+    "id": "6c485041-26ea-4249-a8bd-079387fe8c2f",
+    "name": "Miyove",
+    "district": {
+      "id": "cb42f768-ba45-4016-a9c8-f11bd77e60db"
+    }
+  },
+  {
+    "id": "fa02c91f-63c3-42db-93ce-32adca8f253c",
+    "name": "Mukarange",
+    "district": {
+      "id": "cb42f768-ba45-4016-a9c8-f11bd77e60db"
+    }
+  },
+  {
+    "id": "bf75485e-1255-4d38-a76f-131fd9e90969",
+    "name": "Muko",
+    "district": {
+      "id": "cb42f768-ba45-4016-a9c8-f11bd77e60db"
+    }
+  },
+  {
+    "id": "5d901b86-ef63-4b40-a3fb-4fe7a4f58cde",
+    "name": "Mutete",
+    "district": {
+      "id": "cb42f768-ba45-4016-a9c8-f11bd77e60db"
+    }
+  },
+  {
+    "id": "aa4a4f89-a405-4bf7-b582-39e82d5534db",
+    "name": "Nyamiyaga",
+    "district": {
+      "id": "cb42f768-ba45-4016-a9c8-f11bd77e60db"
+    }
+  },
+  {
+    "id": "dbe30e8e-a7bb-423e-87ba-6aa8b465eaa0",
+    "name": "Nyankenke",
+    "district": {
+      "id": "cb42f768-ba45-4016-a9c8-f11bd77e60db"
+    }
+  },
+  {
+    "id": "df322afb-12e8-4a86-8057-7feff610f1a4",
+    "name": "Rubaya",
+    "district": {
+      "id": "cb42f768-ba45-4016-a9c8-f11bd77e60db"
+    }
+  },
+  {
+    "id": "544e8dce-ae34-45d5-896d-7433b07e0df9",
+    "name": "Rukomo",
+    "district": {
+      "id": "cb42f768-ba45-4016-a9c8-f11bd77e60db"
+    }
+  },
+  {
+    "id": "26f58bec-3201-46fa-9526-4166c3b3c2ef",
+    "name": "Rushaki",
+    "district": {
+      "id": "cb42f768-ba45-4016-a9c8-f11bd77e60db"
+    }
+  },
+  {
+    "id": "761b66f4-47c1-4e14-a185-ed8927ce419d",
+    "name": "Rutare",
+    "district": {
+      "id": "cb42f768-ba45-4016-a9c8-f11bd77e60db"
+    }
+  },
+  {
+    "id": "8cac0c90-e688-4dc8-b98a-66820c6ec480",
+    "name": "Ruvune",
+    "district": {
+      "id": "cb42f768-ba45-4016-a9c8-f11bd77e60db"
+    }
+  },
+  {
+    "id": "5a9c4c27-fdca-4f21-b133-792bf4503b32",
+    "name": "Rwamiko",
+    "district": {
+      "id": "cb42f768-ba45-4016-a9c8-f11bd77e60db"
+    }
+  },
+  {
+    "id": "ccfb8799-1484-48ad-8dce-4ce4606c639f",
+    "name": "Shangasha",
+    "district": {
+      "id": "cb42f768-ba45-4016-a9c8-f11bd77e60db"
+    }
+  },
+  {
+    "id": "ad3b5f6c-4f5b-4f37-9c83-6c6b1e540c09",
+    "name": "Fumbwe",
+    "district": {
+      "id": "c22d1384-54e3-4baf-9d94-ed6575b69ac9"
+    }
+  },
+  {
+    "id": "099d4a46-ae01-455a-8814-fcbfef7930ea",
+    "name": "Gahengeri",
+    "district": {
+      "id": "c22d1384-54e3-4baf-9d94-ed6575b69ac9"
+    }
+  },
+  {
+    "id": "e9966b6f-bcfd-4251-a0c6-2027467fc55a",
+    "name": "Gishali",
+    "district": {
+      "id": "c22d1384-54e3-4baf-9d94-ed6575b69ac9"
+    }
+  },
+  {
+    "id": "e954e0ac-1619-40d6-80d2-91e2616a08f7",
+    "name": "Karenge",
+    "district": {
+      "id": "c22d1384-54e3-4baf-9d94-ed6575b69ac9"
+    }
+  },
+  {
+    "id": "0dded58e-ec08-49a5-98f5-068d33ce05f3",
+    "name": "Kigabiro",
+    "district": {
+      "id": "c22d1384-54e3-4baf-9d94-ed6575b69ac9"
+    }
+  },
+  {
+    "id": "42c41eef-88d7-4b32-84a0-2cc20a5fbee8",
+    "name": "Muhazi",
+    "district": {
+      "id": "c22d1384-54e3-4baf-9d94-ed6575b69ac9"
+    }
+  },
+  {
+    "id": "a850fade-4373-4d08-9e0c-6c4e7e11650b",
+    "name": "Munyaga",
+    "district": {
+      "id": "c22d1384-54e3-4baf-9d94-ed6575b69ac9"
+    }
+  },
+  {
+    "id": "e8b4f8fa-7300-4c63-b588-6eaf893a5366",
+    "name": "Munyiginya",
+    "district": {
+      "id": "c22d1384-54e3-4baf-9d94-ed6575b69ac9"
+    }
+  },
+  {
+    "id": "783300dd-05df-4c1b-8842-49e42f944602",
+    "name": "Musha",
+    "district": {
+      "id": "c22d1384-54e3-4baf-9d94-ed6575b69ac9"
+    }
+  },
+  {
+    "id": "cfe04319-27d1-4f6f-8b09-f65a7e5d8e95",
+    "name": "Muyumbu",
+    "district": {
+      "id": "c22d1384-54e3-4baf-9d94-ed6575b69ac9"
+    }
+  },
+  {
+    "id": "abcc6697-178e-4b04-89e6-7a82e519b2de",
+    "name": "Mwulire",
+    "district": {
+      "id": "c22d1384-54e3-4baf-9d94-ed6575b69ac9"
+    }
+  },
+  {
+    "id": "e88c649c-993a-407e-b841-362681369fea",
+    "name": "Nyakaliro",
+    "district": {
+      "id": "c22d1384-54e3-4baf-9d94-ed6575b69ac9"
+    }
+  },
+  {
+    "id": "9bbc1bd1-db8a-4bb8-bdac-fe9327afe4b8",
+    "name": "Nzige",
+    "district": {
+      "id": "c22d1384-54e3-4baf-9d94-ed6575b69ac9"
+    }
+  },
+  {
+    "id": "fbcbe540-dc60-4ab0-8c75-8a88a9759d58",
+    "name": "Rubona",
+    "district": {
+      "id": "c22d1384-54e3-4baf-9d94-ed6575b69ac9"
+    }
+  },
+  {
+    "id": "fab4baef-214c-4540-a4fa-118f9d8ed0cc",
+    "name": "GATUNDA",
+    "district": {
+      "id": "3a0c342b-6362-4e5d-8cbb-ab62f7c7358d"
+    }
+  },
+  {
+    "id": "ce2a56f4-30e0-4d0c-8d9e-2bc1f5458be2",
+    "name": "KARAMA",
+    "district": {
+      "id": "3a0c342b-6362-4e5d-8cbb-ab62f7c7358d"
+    }
+  },
+  {
+    "id": "aa720a68-d0cf-4348-b533-94ac05447ac1",
+    "name": "KARANGAZI",
+    "district": {
+      "id": "3a0c342b-6362-4e5d-8cbb-ab62f7c7358d"
+    }
+  },
+  {
+    "id": "c0d18d71-fe9a-4322-a592-6b9c7f9997ed",
+    "name": "KATABAGEMU",
+    "district": {
+      "id": "3a0c342b-6362-4e5d-8cbb-ab62f7c7358d"
+    }
+  },
+  {
+    "id": "8a963afe-2555-41a6-a472-f8c89de665a2",
+    "name": "KIYOMBE",
+    "district": {
+      "id": "3a0c342b-6362-4e5d-8cbb-ab62f7c7358d"
+    }
+  },
+  {
+    "id": "b8befe20-76c9-4fcc-9339-2bde04bbce2e",
+    "name": "MATIMBA",
+    "district": {
+      "id": "3a0c342b-6362-4e5d-8cbb-ab62f7c7358d"
+    }
+  },
+  {
+    "id": "8b3f9363-37c6-487f-a4df-c26b9d4edcd6",
+    "name": "MIMURI",
+    "district": {
+      "id": "3a0c342b-6362-4e5d-8cbb-ab62f7c7358d"
+    }
+  },
+  {
+    "id": "05ed1068-2396-4c1d-aa8e-e5ea1da7a73d",
+    "name": "MUKAMA",
+    "district": {
+      "id": "3a0c342b-6362-4e5d-8cbb-ab62f7c7358d"
+    }
+  },
+  {
+    "id": "2c4d1b40-b347-4c08-bc6f-deebb7aa9ff7",
+    "name": "MUSHERI",
+    "district": {
+      "id": "3a0c342b-6362-4e5d-8cbb-ab62f7c7358d"
+    }
+  },
+  {
+    "id": "bd7411c6-800d-422b-acd3-a43a78b3b787",
+    "name": "NYAGATARE",
+    "district": {
+      "id": "3a0c342b-6362-4e5d-8cbb-ab62f7c7358d"
+    }
+  },
+  {
+    "id": "e47b32b0-473e-4ee9-b633-60921fd906a5",
+    "name": "RUKOMO",
+    "district": {
+      "id": "3a0c342b-6362-4e5d-8cbb-ab62f7c7358d"
+    }
+  },
+  {
+    "id": "b88d9321-1e70-4260-bf46-be1a2a411d28",
+    "name": "RWEMPASHA",
+    "district": {
+      "id": "3a0c342b-6362-4e5d-8cbb-ab62f7c7358d"
+    }
+  },
+  {
+    "id": "f2cf45c1-67c3-4d13-bb05-e191b507ef81",
+    "name": "RWIMIYAGA",
+    "district": {
+      "id": "3a0c342b-6362-4e5d-8cbb-ab62f7c7358d"
+    }
+  },
+  {
+    "id": "e67488ba-7331-4a67-8741-d17992b462e3",
+    "name": "TABAGWE",
+    "district": {
+      "id": "3a0c342b-6362-4e5d-8cbb-ab62f7c7358d"
+    }
+  },
+  {
+    "id": "793d8a7e-b1c3-4076-bff8-16026583987c",
+    "name": "Gasange",
+    "district": {
+      "id": "8684af46-5eab-4752-bebf-2722b45c42a9"
+    }
+  },
+  {
+    "id": "bbf6fb1b-4c1b-469b-beb2-76e3ae1a26a0",
+    "name": "Gatsibo",
+    "district": {
+      "id": "8684af46-5eab-4752-bebf-2722b45c42a9"
+    }
+  },
+  {
+    "id": "b8fab4f5-5d73-4b65-9493-81fb565c2aa1",
+    "name": "Gitoki",
+    "district": {
+      "id": "8684af46-5eab-4752-bebf-2722b45c42a9"
+    }
+  },
+  {
+    "id": "07d1abbc-6a8f-40e4-8c26-9ed95e94cad1",
+    "name": "Kabarore",
+    "district": {
+      "id": "8684af46-5eab-4752-bebf-2722b45c42a9"
+    }
+  },
+  {
+    "id": "380bd87d-5a22-4aaf-b758-795958c5b831",
+    "name": "Kageyo",
+    "district": {
+      "id": "8684af46-5eab-4752-bebf-2722b45c42a9"
+    }
+  },
+  {
+    "id": "6bc86595-3a59-4bf9-9178-7fd397a02be5",
+    "name": "Kiramuruzi",
+    "district": {
+      "id": "8684af46-5eab-4752-bebf-2722b45c42a9"
+    }
+  },
+  {
+    "id": "4f24655f-3c1f-45ef-8494-6697ec32b7d2",
+    "name": "Kiziguro",
+    "district": {
+      "id": "8684af46-5eab-4752-bebf-2722b45c42a9"
+    }
+  },
+  {
+    "id": "4ef46c8d-62c5-4022-83e4-39e9a899d2e5",
+    "name": "Muhura",
+    "district": {
+      "id": "8684af46-5eab-4752-bebf-2722b45c42a9"
+    }
+  },
+  {
+    "id": "b47d4caa-1b21-4a1f-8549-977e4a2ea631",
+    "name": "Murambi",
+    "district": {
+      "id": "8684af46-5eab-4752-bebf-2722b45c42a9"
+    }
+  },
+  {
+    "id": "72d82b0a-441a-4d28-8438-cf783379e5e6",
+    "name": "Ngarama",
+    "district": {
+      "id": "8684af46-5eab-4752-bebf-2722b45c42a9"
+    }
+  },
+  {
+    "id": "67ab3d89-38a1-446f-bd87-68eb3171e155",
+    "name": "Nyagihanga",
+    "district": {
+      "id": "8684af46-5eab-4752-bebf-2722b45c42a9"
+    }
+  },
+  {
+    "id": "ae027f86-b7d1-4f6f-a49f-d51ab8bbc5ee",
+    "name": "Remera",
+    "district": {
+      "id": "8684af46-5eab-4752-bebf-2722b45c42a9"
+    }
+  },
+  {
+    "id": "c337bb9b-01b2-4d56-b311-80ea1023894a",
+    "name": "Rugarama",
+    "district": {
+      "id": "8684af46-5eab-4752-bebf-2722b45c42a9"
+    }
+  },
+  {
+    "id": "dcd0e647-04f7-4d28-b49a-69e43c2d2c98",
+    "name": "Rwimbogo",
+    "district": {
+      "id": "8684af46-5eab-4752-bebf-2722b45c42a9"
+    }
+  },
+  {
+    "id": "e0e0e1f5-afc6-4899-be63-27239d9c637b",
+    "name": "Gahini",
+    "district": {
+      "id": "6fe9f701-6cc9-427c-8e26-7533b07bb959"
+    }
+  },
+  {
+    "id": "77a387f1-f9ed-4529-b990-3d21f390efbd",
+    "name": "Kabare",
+    "district": {
+      "id": "6fe9f701-6cc9-427c-8e26-7533b07bb959"
+    }
+  },
+  {
+    "id": "631faa93-a365-460e-9250-1f2f35bb3ebb",
+    "name": "Kabarondo",
+    "district": {
+      "id": "6fe9f701-6cc9-427c-8e26-7533b07bb959"
+    }
+  },
+  {
+    "id": "2fef5fe7-f6bd-41cf-9be5-737bfb3d29cd",
+    "name": "Mukarange",
+    "district": {
+      "id": "6fe9f701-6cc9-427c-8e26-7533b07bb959"
+    }
+  },
+  {
+    "id": "c4333612-73a3-4704-a148-bf0bd7c84f36",
+    "name": "Murama",
+    "district": {
+      "id": "6fe9f701-6cc9-427c-8e26-7533b07bb959"
+    }
+  },
+  {
+    "id": "60de46f5-9fc7-4e56-be66-b4cc3de45fc8",
+    "name": "Murundi",
+    "district": {
+      "id": "6fe9f701-6cc9-427c-8e26-7533b07bb959"
+    }
+  },
+  {
+    "id": "1e4e1335-9096-4c17-81d9-8e87a2d68c89",
+    "name": "Mwiri",
+    "district": {
+      "id": "6fe9f701-6cc9-427c-8e26-7533b07bb959"
+    }
+  },
+  {
+    "id": "505d2aaf-9e92-406b-a148-e6f7c58ebe2c",
+    "name": "Ndego",
+    "district": {
+      "id": "6fe9f701-6cc9-427c-8e26-7533b07bb959"
+    }
+  },
+  {
+    "id": "bf7fab99-2584-4cea-94b0-58e4520b930a",
+    "name": "Nyamirama",
+    "district": {
+      "id": "6fe9f701-6cc9-427c-8e26-7533b07bb959"
+    }
+  },
+  {
+    "id": "c0ef89c3-c1a1-4266-91b0-5a7d963cf1ad",
+    "name": "Rukara",
+    "district": {
+      "id": "6fe9f701-6cc9-427c-8e26-7533b07bb959"
+    }
+  },
+  {
+    "id": "35615cb8-64b3-4b63-bb26-2a4affd69511",
+    "name": "Ruramira",
+    "district": {
+      "id": "6fe9f701-6cc9-427c-8e26-7533b07bb959"
+    }
+  },
+  {
+    "id": "6c503fa6-86b8-4968-8525-1ed645ebb9be",
+    "name": "Rwinkwavu",
+    "district": {
+      "id": "6fe9f701-6cc9-427c-8e26-7533b07bb959"
+    }
+  },
+  {
+    "id": "eb5454a7-fdea-4d15-8a8e-07d1b129f9d6",
+    "name": "Gahara",
+    "district": {
+      "id": "618548a5-e329-4f53-9b01-e78a67471ecb"
+    }
+  },
+  {
+    "id": "ac679809-abb1-4914-ab8b-2b9647722bb7",
+    "name": "Gatore",
+    "district": {
+      "id": "618548a5-e329-4f53-9b01-e78a67471ecb"
+    }
+  },
+  {
+    "id": "d0c5e24d-d9d4-4080-95f6-b75998dd5609",
+    "name": "Kigarama",
+    "district": {
+      "id": "618548a5-e329-4f53-9b01-e78a67471ecb"
+    }
+  },
+  {
+    "id": "914efe4a-62ab-4ee2-a4d0-2b7ce59b8544",
+    "name": "Kigina",
+    "district": {
+      "id": "618548a5-e329-4f53-9b01-e78a67471ecb"
+    }
+  },
+  {
+    "id": "b74c8c22-fad6-4255-819d-0de87321a97e",
+    "name": "Kirehe",
+    "district": {
+      "id": "618548a5-e329-4f53-9b01-e78a67471ecb"
+    }
+  },
+  {
+    "id": "f8d70570-e317-4240-98a5-e35b73544e49",
+    "name": "Mahama",
+    "district": {
+      "id": "618548a5-e329-4f53-9b01-e78a67471ecb"
+    }
+  },
+  {
+    "id": "7c56a379-22d6-4967-a754-16255613e3bc",
+    "name": "Mpanga",
+    "district": {
+      "id": "618548a5-e329-4f53-9b01-e78a67471ecb"
+    }
+  },
+  {
+    "id": "2ac64009-8c20-421f-90fb-1c6161372845",
+    "name": "Musaza",
+    "district": {
+      "id": "618548a5-e329-4f53-9b01-e78a67471ecb"
+    }
+  },
+  {
+    "id": "052dd979-702e-4489-9a01-212c6a0e07c0",
+    "name": "Mushikiri",
+    "district": {
+      "id": "618548a5-e329-4f53-9b01-e78a67471ecb"
+    }
+  },
+  {
+    "id": "8937a4dd-e36b-48c8-bfa7-b5de3cc15dde",
+    "name": "Nasho",
+    "district": {
+      "id": "618548a5-e329-4f53-9b01-e78a67471ecb"
+    }
+  },
+  {
+    "id": "9d346eed-4806-472b-9784-998c488c3550",
+    "name": "Nyamugari",
+    "district": {
+      "id": "618548a5-e329-4f53-9b01-e78a67471ecb"
+    }
+  },
+  {
+    "id": "bcec8622-0251-4dba-a9f3-3fefbcb74e08",
+    "name": "Nyarubuye",
+    "district": {
+      "id": "618548a5-e329-4f53-9b01-e78a67471ecb"
+    }
+  },
+  {
+    "id": "cf49101e-937a-4889-918f-8f806d954a67",
+    "name": "Gashanda",
+    "district": {
+      "id": "09bdbf99-cd7d-48bf-a03e-3050c4a7ee09"
+    }
+  },
+  {
+    "id": "3c7bce10-46d8-4789-821b-5781bd7320e9",
+    "name": "Jarama",
+    "district": {
+      "id": "09bdbf99-cd7d-48bf-a03e-3050c4a7ee09"
+    }
+  },
+  {
+    "id": "a6a1ef79-b16a-47ff-8ba7-601574d823dc",
+    "name": "Karembo",
+    "district": {
+      "id": "09bdbf99-cd7d-48bf-a03e-3050c4a7ee09"
+    }
+  },
+  {
+    "id": "fa7debb9-1524-4221-9ba7-33f2f2df1749",
+    "name": "Kazo",
+    "district": {
+      "id": "09bdbf99-cd7d-48bf-a03e-3050c4a7ee09"
+    }
+  },
+  {
+    "id": "240ae1ff-1d8a-423d-95c7-228545958621",
+    "name": "Kibungo",
+    "district": {
+      "id": "09bdbf99-cd7d-48bf-a03e-3050c4a7ee09"
+    }
+  },
+  {
+    "id": "9fd8e273-0806-45c1-99ea-fb02cffb9dd8",
+    "name": "Mugesera",
+    "district": {
+      "id": "09bdbf99-cd7d-48bf-a03e-3050c4a7ee09"
+    }
+  },
+  {
+    "id": "eb0f3e78-9837-4cca-9587-b0f6d6578f46",
+    "name": "Murama",
+    "district": {
+      "id": "09bdbf99-cd7d-48bf-a03e-3050c4a7ee09"
+    }
+  },
+  {
+    "id": "4e916b51-35d1-4c3b-9a0e-e797f408c8ab",
+    "name": "Mutenderi",
+    "district": {
+      "id": "09bdbf99-cd7d-48bf-a03e-3050c4a7ee09"
+    }
+  },
+  {
+    "id": "03d8177e-93f3-4af6-8f76-ff2812d282db",
+    "name": "Remera",
+    "district": {
+      "id": "09bdbf99-cd7d-48bf-a03e-3050c4a7ee09"
+    }
+  },
+  {
+    "id": "1b2c4f99-6745-44cf-99d9-376bf8b046bd",
+    "name": "Rukira",
+    "district": {
+      "id": "09bdbf99-cd7d-48bf-a03e-3050c4a7ee09"
+    }
+  },
+  {
+    "id": "95eef7d9-d75c-4ede-8a67-0e5d948116a8",
+    "name": "Rukumberi",
+    "district": {
+      "id": "09bdbf99-cd7d-48bf-a03e-3050c4a7ee09"
+    }
+  },
+  {
+    "id": "cdb21e71-ac96-4ba8-bcd6-63051f32596a",
+    "name": "Rurenge",
+    "district": {
+      "id": "09bdbf99-cd7d-48bf-a03e-3050c4a7ee09"
+    }
+  },
+  {
+    "id": "1f3d3dcf-6a6c-464d-93c1-af1d85c45f17",
+    "name": "Sake",
+    "district": {
+      "id": "09bdbf99-cd7d-48bf-a03e-3050c4a7ee09"
+    }
+  },
+  {
+    "id": "2875053a-5ee6-404a-88f6-e2d5de2d6c6e",
+    "name": "Zaza",
+    "district": {
+      "id": "09bdbf99-cd7d-48bf-a03e-3050c4a7ee09"
+    }
+  },
+  {
+    "id": "63bbf269-9660-4204-a064-0d43ae4aa67e",
+    "name": "Gashora",
+    "district": {
+      "id":"2940001e-bde5-461e-a072-51e4f2c70165"
+    }
+  },
+  {
+    "id": "f0feb8ba-b77b-408f-b9b6-52919c286672",
+    "name": "Juru",
+    "district": {
+      "id":"2940001e-bde5-461e-a072-51e4f2c70165"
+    }
+  },
+  {
+    "id": "fb7ae1e7-fc01-4f78-a8ba-668a38203f39",
+    "name": "Kamabuye",
+    "district": {
+      "id":"2940001e-bde5-461e-a072-51e4f2c70165"
+    }
+  },
+  {
+    "id": "ac4d38bf-1572-4567-a014-0bfccb9434a2",
+    "name": "Mareba",
+    "district": {
+      "id":"2940001e-bde5-461e-a072-51e4f2c70165"
+    }
+  },
+  {
+    "id": "10b703e9-949a-46cf-be92-6ad9c3a486c4",
+    "name": "Mayange",
+    "district": {
+      "id":"2940001e-bde5-461e-a072-51e4f2c70165"
+    }
+  },
+  {
+    "id": "44fb41ca-7034-4834-a718-d7130fb711b3",
+    "name": "Musenyi",
+    "district": {
+      "id":"2940001e-bde5-461e-a072-51e4f2c70165"
+    }
+  },
+  {
+    "id": "6b4f6a58-5942-4a5e-9e26-d168598b6064",
+    "name": "Mwogo",
+    "district": {
+      "id":"2940001e-bde5-461e-a072-51e4f2c70165"
+    }
+  },
+  {
+    "id": "3f59aa88-9336-4215-8d02-f0fa42844d4b",
+    "name": "Ngeruka",
+    "district": {
+      "id":"2940001e-bde5-461e-a072-51e4f2c70165"
+    }
+  },
+  {
+    "id": "67d13ec3-50a3-4681-8264-2d210ef96d0d",
+    "name": "Ntarama",
+    "district": {
+      "id":"2940001e-bde5-461e-a072-51e4f2c70165"
+    }
+  },
+  {
+    "id": "5164d4ba-48b4-4dd8-aed8-16b4e269476a",
+    "name": "Nyamata",
+    "district": {
+      "id":"2940001e-bde5-461e-a072-51e4f2c70165"
+    }
+  },
+  {
+    "id": "1357e66b-6f73-4c8f-a4b4-b4038881cc60",
+    "name": "Nyarugenge",
+    "district": {
+      "id":"2940001e-bde5-461e-a072-51e4f2c70165"
+    }
+  },
+  {
+    "id": "74f5fabf-3120-49e6-b6d1-6121ffc01dfd",
+    "name": "Ririma",
+    "district": {
+      "id":"2940001e-bde5-461e-a072-51e4f2c70165"
+    }
+  },
+  {
+    "id": "86a0e53c-6e8a-4913-b262-725969001b93",
+    "name": "Ruhuha",
+    "district": {
+      "id":"2940001e-bde5-461e-a072-51e4f2c70165"
+    }
+  },
+  {
+    "id": "5705a689-c53c-464c-a326-d9659b700636",
+    "name": "Rweru",
+    "district": {
+      "id":"2940001e-bde5-461e-a072-51e4f2c70165"
+    }
+  },
+  {
+    "id": "4d6a255c-2247-4033-8aab-c3558a20a4dc",
+    "name": "Shyara",
+    "district": {
+      "id":"2940001e-bde5-461e-a072-51e4f2c70165"
+    }
+  }
+]
